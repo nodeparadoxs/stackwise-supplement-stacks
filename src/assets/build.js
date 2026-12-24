@@ -8,6 +8,15 @@
   var $=function(id){return document.getElementById(id);};
   function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
   function has(s){return state.items.some(function(x){return x.s===s;});}
+  var PURCHASE_BLOCKS=[["huperzine-a","alpha-gpc"],["huperzine-a","citicoline"]];
+  function blockedPartners(s){
+    var partners=[];
+    PURCHASE_BLOCKS.forEach(function(pair){
+      if(pair.indexOf(s)<0||!pair.every(function(other){return has(other);})) return;
+      pair.forEach(function(other){if(other!==s&&has(other)&&partners.indexOf(other)<0) partners.push(other);});
+    });
+    return partners;
+  }
   function shortName(n){return n.replace(/ \(.*\)$/,"");}
 
   // ---------- URL state ----------
@@ -65,15 +74,16 @@
     $("bcount").textContent=state.items.length?state.items.length+" ingredient"+(state.items.length>1?"s":""):"";
     if(!state.items.length){ ul.innerHTML='<li class="b-empty">Your stack is empty. Add ingredients on the left, or load an existing stack.</li>'; return; }
     ul.innerHTML=state.items.map(function(x){
-      var g=ING[x.s], c=choice(x), side="";
+      var g=ING[x.s], c=choice(x), partners=blockedPartners(x.s), blocked=partners.length>0, side="";
       var info="";
       if(g.buy!=="amazon") info='<span class="ask">'+(g.buy==="test-first"?"🩺 Ask your doctor / get tested first":"💊 Ask your pharmacist first")+'</span>';
+      else if(blocked) info='<span class="ask">Purchase link withheld while combined with '+esc(names(partners))+'. Remove one to restore it.</span>';
       else if(c&&c.p) info=bars(pscale(c.p))+' <span class="small muted">'+esc(c.p.brand)+(c.fallback?" (only verified pick)":"")+'</span>';
       else info='<span class="small muted">No verified product yet</span>';
       var swap="";
-      if(g.buy==="amazon"&&g.prime&&g.frugal){ var cur=c.kind;
+      if(!blocked&&g.buy==="amazon"&&g.prime&&g.frugal){ var cur=c.kind;
         swap='<button type="button" class="b-mini" data-swap="'+x.s+'" title="Switch this item between Prime and Frugal Prime">Using: '+(cur==="prime"?"Prime":"Frugal Prime")+' ⇄</button>'; }
-      return '<li>'+thumbHTML(g,c&&c.p)+'<div><div class="nm"><a href="/ingredient/'+x.s+'/" data-ing="'+x.s+'">'+esc(g.name)+'</a></div><div class="small muted">'+esc(g.short)+(x.src?" · from "+esc(x.src):"")+'</div><div class="b-actions">'+swap+'<button type="button" class="more" data-ing="'+x.s+'">Details &amp; warnings</button></div></div><div class="b-side">'+info+' <button type="button" class="b-remove" data-rm="'+x.s+'" aria-label="Remove '+esc(g.name)+'">Remove</button></div></li>';
+      return '<li>'+thumbHTML(g,blocked?null:c&&c.p)+'<div><div class="nm"><a href="/ingredient/'+x.s+'/" data-ing="'+x.s+'">'+esc(g.name)+'</a></div><div class="small muted">'+esc(g.short)+(x.src?" · from "+esc(x.src):"")+'</div><div class="b-actions">'+swap+'<button type="button" class="more" data-ing="'+x.s+'">Details &amp; warnings</button></div></div><div class="b-side">'+info+' <button type="button" class="b-remove" data-rm="'+x.s+'" aria-label="Remove '+esc(g.name)+'">Remove</button></div></li>';
     }).join("");
   }
 
@@ -118,7 +128,7 @@
     (state.dupes||[]).forEach(function(s){});
     if(state.dupes&&state.dupes.length) W.push(["info","Duplicate merged: "+names(state.dupes)+" appeared more than once (for example in two loaded stacks) and "+(state.dupes.length>1?"are":"is")+" listed only once."]);
     if(inAll(["same","st-johns-wort"])) W.push(["danger","Do not combine SAMe and St. John's wort — together they can cause serotonin syndrome."]);
-    if(S.indexOf("huperzine-a")>-1 && some(["alpha-gpc","citicoline"]).length) W.push(["danger","Huperzine A plus "+names(some(["alpha-gpc","citicoline"]))+" can cause cholinergic overload (nausea, sweating, cramps, slow heart rate). Pick one, start low, and never combine with prescription Alzheimer's drugs."]);
+    if(S.indexOf("huperzine-a")>-1 && some(["alpha-gpc","citicoline"]).length) W.push(["danger","Huperzine A plus "+names(some(["alpha-gpc","citicoline"]))+" can cause additive cholinergic effects (nausea, sweating, cramps, slow heart rate). Choose one. Purchase links for these ingredients are withheld until one is removed. Never combine Huperzine A with prescription Alzheimer's drugs."]);
     var st=some(STIM), mild=some(MILD_STIM);
     if(st.length>1) W.push(["warn","Stacking stimulants: "+names(st)+" both contain caffeine/stimulant compounds. Count total caffeine (keep under ~400 mg/day, less if sensitive or pregnant)."]);
     else if(st.length===1&&mild.length) W.push(["info",names(st)+" plus stimulating herbs ("+names(mild)+") may add to jitteriness or raise heart rate in sensitive people."]);
@@ -155,9 +165,14 @@
     var box=$("bbuy");
     if(!state.items.length){ box.innerHTML='<p class="b-empty">Add ingredients to generate a buy list.</p>'; $("bcopy").disabled=true; $("bshare").disabled=true; return; }
     $("bcopy").disabled=false; $("bshare").disabled=false;
-    var total=0, priced=0, lines=[], html="";
+    var total=0, priced=0, blocked=0, lines=[], html="";
     state.items.forEach(function(x,idx){
-      var g=ING[x.s], c=choice(x), n=idx+1;
+      var g=ING[x.s], c=choice(x), partners=blockedPartners(x.s), n=idx+1;
+      if(partners.length){
+        blocked++;
+        html+='<li><span class="thumb ph" aria-hidden="true"></span><div><strong>'+n+'. '+esc(g.name)+'</strong><br><span class="ask">Purchase link withheld while combined with '+esc(names(partners))+'. Remove one ingredient to restore the link.</span></div></li>';
+        lines.push(n+". "+g.name+" — purchase link withheld while combined with "+names(partners)+"; remove one ingredient to restore the link."); return;
+      }
       if(g.buy!=="amazon"){
         html+='<li><span class="thumb ph" aria-hidden="true"></span><div><strong>'+n+'. '+esc(g.name)+'</strong><br><span class="ask">'+(g.buy==="test-first"?"🩺 Ask your doctor / get tested first":"💊 Ask your pharmacist first")+'</span></div></li>';
         lines.push(n+". "+g.name+" — "+(g.buy==="test-first"?"ask your doctor / get tested first":"ask your pharmacist first")+" (no product link)"); return; }
@@ -172,7 +187,7 @@
       }
     });
     var lvl=priced?stackScale(total):null;
-    var head='<div class="b-costline"><span><strong>'+state.items.length+'</strong> ingredient'+(state.items.length>1?"s":"")+'</span>'+(lvl?'<span>Relative cost of the list: <strong>'+bars(lvl.length)+'</strong> <span class="small muted">('+priced+' product'+(priced>1?"s":"")+', '+(state.mode==="prime"?"Prime":"Frugal Prime")+' preference)</span></span>':"")+'</div>';
+    var head='<div class="b-costline"><span><strong>'+state.items.length+'</strong> ingredient'+(state.items.length>1?"s":"")+'</span>'+(lvl?'<span>Relative cost of the list: <strong>'+bars(lvl.length)+'</strong> <span class="small muted">('+priced+' product'+(priced>1?"s":"")+', '+(state.mode==="prime"?"Prime":"Frugal Prime")+' preference'+(blocked?'; excludes '+blocked+' safety-held item'+(blocked>1?'s':''):'')+')</span></span>':(blocked?'<span class="ask">Cost estimate excludes '+blocked+' safety-held item'+(blocked>1?'s':'')+'.</span>':""))+'</div>';
     box.innerHTML=head+'<ol class="buy-list" style="list-style:none">'+html+'</ol>'+(TAG?'<p class="small muted">As an Amazon Associate I earn from qualifying purchases. StackWise may earn a commission at no extra cost to you.</p>':"")+'<p class="price-note" data-static="1">Cost is shown as relative levels ($ to $$$$), not prices. Check the current price and label on Amazon before you buy.</p>';
     buyText="My StackWise stack ("+(state.mode==="prime"?"Prime":"Frugal Prime")+" picks)\n"+lines.join("\n")+"\n\n"+shareURL()+(TAG?"\n\nAs an Amazon Associate I earn from qualifying purchases.":"");
     if(window.__swHydrate) window.__swHydrate(box);

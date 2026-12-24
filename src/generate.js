@@ -363,7 +363,7 @@ emit("/about/", page({ path:"/about/", title:"Safety & Disclosures", desc:"Impor
           <div class="b-copy"><button type="button" id="bcopy" disabled>Copy buy list</button><button type="button" id="bshare" class="alt" disabled>Copy shareable stack link</button></div><p class="b-status" id="bstatus" role="status" aria-live="polite"></p></section>
       </div>
     </div>
-    <p class="small muted" style="margin-top:18px">Your stack is saved in the page link, so you can bookmark it or share it. Nothing is sent to a server. Not medical advice.</p>
+    <p class="small muted" style="margin-top:18px">Your current stack is encoded in the page URL so you can bookmark or share it. The URL includes your selected ingredient slugs; opening or reloading a shared link sends those values in the page request, and anyone with the link can see your selections. Share only if you're comfortable revealing them. Not medical advice.</p>
     <script type="application/json" id="sw-build-data">${json}</script>
     ${Object.keys(ING).map(tpl).join("")}`,
     jsonld:[{ "@context":"https://schema.org", "@type":"WebApplication", name:"Build a Stack", url:abs(p), applicationCategory:"HealthApplication", operatingSystem:"Any", description:"Build a custom supplement stack with evidence, timeline, safety checks and a buy list." }, crumbs([["Stacks","/"],["Build a Stack",p]])] }));
