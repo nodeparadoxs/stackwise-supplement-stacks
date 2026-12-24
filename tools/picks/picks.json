@@ -1,0 +1,1375 @@
+{
+ "l-theanine": {
+  "P": {
+   "asin": "B0797BLW59",
+   "brand": "Thorne",
+   "title": "THORNE Theanine, 200 mg L-Theanine, 90 Capsules (NSF Contents Certified)",
+   "price": 68.0,
+   "units": 90,
+   "perDay": 1
+  },
+  "F": {
+   "asin": "B00TXY32FY",
+   "brand": "Sports Research",
+   "title": "Sports Research L-Theanine 200 mg with Suntheanine, 60 Softgels",
+   "price": 15.96,
+   "units": 60,
+   "perDay": 1
+  }
+ },
+ "lions-mane": {
+  "P": {
+   "asin": "B084JVN2VT",
+   "brand": "Real Mushrooms",
+   "title": "Real Mushrooms Lion's Mane Capsules (organic fruiting-body extract), 300 ct",
+   "price": 55.96,
+   "units": 300,
+   "perDay": 2,
+   "image": "https://m.media-amazon.com/images/I/61nq8sx6kPL.jpg"
+  },
+  "F": {
+   "asin": "B0CVNDCTNT",
+   "brand": "Nutraharmony",
+   "title": "Nutraharmony Organic Lion's Mane 1200 mg (fruiting-body extract), 120 Vegan Caps",
+   "price": 19.89,
+   "units": 120,
+   "perDay": 2
+  }
+ },
+ "creatine": {
+  "F": {
+   "asin": "B01EVVQX9U",
+   "brand": "Nutricost",
+   "title": "Nutricost Creatine Monohydrate Powder, 1 kg (200 servings), Unflavored",
+   "price": 29.37,
+   "units": 200,
+   "perDay": 1
+  },
+  "P": {
+   "asin": "B07978VPPH",
+   "brand": "Thorne",
+   "title": "THORNE Creatine, Micronized Creatine Monohydrate Powder, 90 servings (NSF Certified for Sport)",
+   "price": 44.0,
+   "units": 90,
+   "perDay": 1
+  }
+ },
+ "bacopa": {
+  "P": {
+   "asin": "B0006NZPGA",
+   "brand": "Himalaya",
+   "title": "Himalaya Organic Bacopa Monnieri 750 mg, 60 Caplets",
+   "price": 25.99,
+   "units": 60,
+   "perDay": 1
+  },
+  "F": {
+   "asin": "B07RFZ8TX2",
+   "brand": "NOW Foods",
+   "title": "NOW Bacopa Extract 450 mg (40% bacosides), 90 Veg Caps",
+   "price": 16.99,
+   "units": 90,
+   "perDay": 1
+  }
+ },
+ "alpha-gpc": {
+  "P": {
+   "asin": "B0013OQEHU",
+   "brand": "Jarrow Formulas",
+   "title": "Jarrow Alpha GPC 300 mg, 60 Veggie Capsules",
+   "price": 35.94,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B076XDRNWH",
+   "brand": "Nutricost",
+   "title": "Nutricost Alpha GPC 300 mg per capsule, 60 Vegetarian Capsules",
+   "price": 14.95,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "huperzine-a": {
+  "P": {
+   "asin": "B0767MS2KF",
+   "brand": "Double Wood",
+   "title": "Double Wood Huperzine A 200 mcg, 120 Tablets",
+   "price": 19.95,
+   "units": 120.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B089NB9KRH",
+   "brand": "Nutricost",
+   "title": "Nutricost Huperzine A 200 mcg, 240 Capsules",
+   "price": 19.95,
+   "units": 240.0,
+   "perDay": 1.0
+  }
+ },
+ "caffeine": {
+  "P": {
+   "asin": "B00OACOCTY",
+   "brand": "Prolab",
+   "title": "Prolab Caffeine 200 mg, 100 Tablets",
+   "price": 7.99,
+   "units": 100.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B08JQQ2RM4",
+   "brand": "Nutricost",
+   "title": "Nutricost Caffeine 100 mg, 500 Capsules",
+   "price": 12.71,
+   "units": 500.0,
+   "perDay": 1.0
+  }
+ },
+ "citicoline": {
+  "P": {
+   "asin": "B001ES8FYU",
+   "brand": "Healthy Origins",
+   "title": "Healthy Origins Cognizin Citicoline 250 mg, 60 Veggie Caps",
+   "price": 21.99,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B004JO4EFU",
+   "brand": "Jarrow Formulas",
+   "title": "Jarrow Citicoline (CDP Choline) 250 mg, 120 Capsules",
+   "price": 49.29,
+   "units": 120.0,
+   "perDay": 1.0
+  }
+ },
+ "l-tyrosine": {
+  "P": {
+   "asin": "B0064QN3NU",
+   "brand": "Pure Encapsulations",
+   "title": "Pure Encapsulations L-Tyrosine 500 mg, 90 Capsules",
+   "price": 27.2,
+   "units": 90,
+   "perDay": 2
+  },
+  "F": {
+   "asin": "B00QSDOM0M",
+   "brand": "NOW Foods",
+   "title": "NOW L-Tyrosine 500 mg, 120 Capsules",
+   "price": null,
+   "units": 120.0,
+   "perDay": 1.0
+  }
+ },
+ "rhodiola": {
+  "P": {
+   "asin": "B0009DTKJU",
+   "brand": "Thorne",
+   "title": "Thorne Rhodiola, 100 mg Rhodiola rosea extract, 60 Capsules",
+   "price": 24.0,
+   "units": 60.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B005P0U7TY",
+   "brand": "NOW Foods",
+   "title": "NOW Rhodiola 500 mg (3% rosavins), 60 Veg Caps",
+   "price": 18.95,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "panax-ginseng": {
+  "P": {
+   "asin": "B0016RNX2S",
+   "brand": "Pure Encapsulations",
+   "title": "Pure Encapsulations Panax Ginseng (15% ginsenosides), 120 Capsules",
+   "price": 69.0,
+   "units": 120,
+   "perDay": 1
+  },
+  "F": {
+   "asin": "B0013OXFF4",
+   "brand": "NOW Foods",
+   "title": "NOW Panax Ginseng Root 500 mg, 250 Veg Caps",
+   "price": null,
+   "units": 250.0,
+   "perDay": 1.0
+  }
+ },
+ "omega-3": {
+  "F": {
+   "asin": "B07DX89ZHN",
+   "brand": "Sports Research",
+   "title": "Sports Research Triple Strength Omega-3 Fish Oil 1250 mg (Wild Alaska Pollock), 90 Softgels",
+   "price": null,
+   "units": 90,
+   "perDay": 1.0
+  },
+  "P": {
+   "asin": "B002CQU54Q",
+   "brand": "Nordic Naturals",
+   "title": "Nordic Naturals Ultimate Omega (1280 mg omega-3 per 2 softgels), Lemon, 120 Softgels",
+   "price": null,
+   "units": 120.0,
+   "perDay": 2.0
+  }
+ },
+ "algae-omega-3": {
+  "P": {
+   "asin": "B009KTUGSS",
+   "brand": "Nordic Naturals",
+   "title": "Nordic Naturals Algae Omega (715 mg EPA+DHA per 2 softgels), 120 Softgels",
+   "price": null,
+   "units": 120.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B0842DJJYC",
+   "brand": "Sports Research",
+   "title": "Sports Research Vegan Omega-3 Algae Oil, 60 Plantgels",
+   "price": null,
+   "units": 60.0,
+   "perDay": 2.0
+  }
+ },
+ "phosphatidylserine": {
+  "P": {
+   "asin": "B000FGZG4O",
+   "brand": "Thorne",
+   "title": "Thorne Phosphatidylserine 100 mg, 60 Capsules",
+   "price": 63.04,
+   "units": 60,
+   "perDay": 1
+  },
+  "F": {
+   "asin": "B0013OXFTU",
+   "brand": "NOW Foods",
+   "title": "NOW Phosphatidyl Serine 100 mg, 120 Veg Caps",
+   "price": null,
+   "units": 120.0,
+   "perDay": 1.0
+  }
+ },
+ "ginkgo": {
+  "P": {
+   "asin": "B00029F4SM",
+   "brand": "Nature's Way",
+   "title": "Nature's Way Ginkgold Max (EGb 761-type extract) 120 mg, 60 Tablets",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B002Y27JYM",
+   "brand": "Nature's Bounty",
+   "title": "Nature's Bounty Ginkgo Biloba 120 mg, 100 Capsules",
+   "price": null,
+   "units": 100.0,
+   "perDay": 1.0
+  }
+ },
+ "ashwagandha": {
+  "P": {
+   "asin": "B0013OQEO8",
+   "brand": "Jarrow Formulas",
+   "title": "Jarrow Ashwagandha (KSM-66) 300 mg, 120 Capsules",
+   "price": null,
+   "units": 120.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B079K32QB6",
+   "brand": "Nutricost",
+   "title": "Nutricost KSM-66 Ashwagandha Root Extract 600 mg, 60 Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "magnesium": {
+  "P": {
+   "asin": "B0058HWV9S",
+   "brand": "Pure Encapsulations",
+   "title": "Pure Encapsulations Magnesium (Glycinate) 120 mg, 180 Capsules",
+   "price": null,
+   "units": 180.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B000BD0RT0",
+   "brand": "Doctor's Best",
+   "title": "Doctor's Best High Absorption Magnesium Glycinate 200 mg (per 2 tablets), 240 Tablets",
+   "price": null,
+   "units": 240.0,
+   "perDay": 2.0
+  }
+ },
+ "lavender-oil": {
+  "P": {
+   "asin": "B0072POIB8",
+   "brand": "Integrative Therapeutics",
+   "title": "Integrative Therapeutics Lavela WS 1265 (Silexan lavender oil), 60 Softgels",
+   "price": 37.5,
+   "units": 60,
+   "perDay": 1
+  },
+  "F": {
+   "asin": "B0CZC9FF8S",
+   "brand": "Nature's Way",
+   "title": "Nature's Way CalmAid Lavender Oil (Silexan 80 mg), 90 Softgels",
+   "price": 38.99,
+   "units": 90,
+   "perDay": 1
+  }
+ },
+ "saffron": {
+  "P": {
+   "asin": "B0GVTHH53W",
+   "brand": "Nature's Way",
+   "title": "Nature's Way Saffron (affron extract) 28 mg, 60 Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B092CRKT4W",
+   "brand": "California Gold Nutrition",
+   "title": "California Gold Nutrition Saffron Extract with affron 28 mg, 60 Veggie Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "vitamin-d3": {
+  "F": {
+   "asin": "B004U3Y8NI",
+   "brand": "Nature Made",
+   "title": "Nature Made Vitamin D3 2000 IU (USP Verified), 220 Tablets",
+   "price": null,
+   "units": 220.0,
+   "perDay": 1.0
+  },
+  "P": {
+   "asin": "B0797H3VQS",
+   "brand": "Thorne",
+   "title": "THORNE Vitamin D-1,000 (D3 1,000 IU, NSF Contents Certified), 90 Capsules",
+   "price": null,
+   "units": 90.0,
+   "perDay": 1.0
+  }
+ },
+ "melatonin": {
+  "P": {
+   "asin": "B000VYVU9K",
+   "brand": "Pure Encapsulations",
+   "title": "Pure Encapsulations Melatonin 0.5 mg, 60 Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B005DEK990",
+   "brand": "Nature Made",
+   "title": "Nature Made Melatonin 3 mg (USP Verified), 240 Tablets",
+   "price": 10.73,
+   "units": 240.0,
+   "perDay": 1.0
+  }
+ },
+ "glycine": {
+  "P": {
+   "asin": "B0016BX8O2",
+   "brand": "Pure Encapsulations",
+   "title": "Pure Encapsulations Glycine 500 mg, 180 Capsules",
+   "price": 28.0,
+   "units": 180.0,
+   "perDay": 6.0
+  },
+  "F": {
+   "asin": "B0013OVZJW",
+   "brand": "NOW Foods",
+   "title": "NOW Glycine Pure Powder, 1 lb (about 151 x 3 g servings)",
+   "price": 16.53,
+   "units": 151.0,
+   "perDay": 1.0
+  }
+ },
+ "tart-cherry": {
+  "P": {
+   "asin": "B00TP54IFO",
+   "brand": "Sports Research",
+   "title": "Sports Research Tart Cherry Fruit Complex 800 mg, 60 Softgels",
+   "price": 20.97,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B07TD6KJS3",
+   "brand": "Nutricost",
+   "title": "Nutricost Tart Cherry Extract 300 mg (10:1), 240 Vegetarian Capsules",
+   "price": 11.21,
+   "units": 240.0,
+   "perDay": 2.0
+  }
+ },
+ "vitamin-b12": {
+  "P": {
+   "asin": "B002BKW1YA",
+   "brand": "Thorne",
+   "title": "THORNE Vitamin B12 1,000 mcg (methylcobalamin), 60 Capsules",
+   "price": 24.0,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B005BU2KRU",
+   "brand": "Nature Made",
+   "title": "Nature Made Vitamin B12 1000 mcg (USP Verified), 90 Softgels",
+   "price": 15.38,
+   "units": 90.0,
+   "perDay": 1.0
+  }
+ },
+ "chamomile": {
+  "P": {
+   "asin": "B09DGTBBSF",
+   "brand": "Double Wood",
+   "title": "Double Wood Apigenin 50 mg (chamomile flavonoid, NSF Certified), 120 Capsules",
+   "price": null,
+   "units": 120.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B00014GAF4",
+   "brand": "Nature's Way",
+   "title": "Nature's Way Chamomile Standardized (1.2% apigenin), 60 Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 2.0
+  }
+ },
+ "coq10": {
+  "P": {
+   "asin": "B0013OXABS",
+   "brand": "Jarrow Formulas",
+   "title": "Jarrow QH-absorb Ubiquinol (CoQ10) 100 mg, 60 Softgels",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B072LD2NZ7",
+   "brand": "Qunol",
+   "title": "Qunol Mega Ubiquinol CoQ10 100 mg, 100 Softgels",
+   "price": null,
+   "units": 100.0,
+   "perDay": 1.0
+  }
+ },
+ "maca": {
+  "P": {
+   "asin": "B00HLJMFOW",
+   "brand": "Gaia Herbs",
+   "title": "Gaia Herbs Maca Root (organic gelatinized, 500 mg), 60 Vegan Capsules",
+   "price": 21.59,
+   "units": 60.0,
+   "perDay": 3.0
+  },
+  "F": {
+   "asin": "B001DAYJOY",
+   "brand": "NOW Foods",
+   "title": "NOW Maca 500 mg, 250 Veg Caps",
+   "price": 13.99,
+   "units": 250.0,
+   "perDay": 3.0
+  }
+ },
+ "l-citrulline": {
+  "F": {
+   "asin": "B003O1GK6A",
+   "brand": "NOW Foods",
+   "title": "NOW L-Citrulline 750 mg, 180 Veg Caps",
+   "price": null,
+   "units": 180.0,
+   "perDay": 4.0
+  }
+ },
+ "citrulline-malate": {
+  "F": {
+   "asin": "B010RIW67O",
+   "brand": "Nutricost",
+   "title": "Nutricost L-Citrulline Malate 2:1 Powder, 600 g (3 g scoops)",
+   "price": null,
+   "units": 200.0,
+   "perDay": 2.0
+  }
+ },
+ "tongkat-ali": {
+  "P": {
+   "asin": "B09TM2LTM5",
+   "brand": "Double Wood",
+   "title": "Double Wood LJ100 Tongkat Ali (40% glycosaponins) 100 mg, 120 Capsules",
+   "price": null,
+   "units": 120.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B0B724WJT6",
+   "brand": "AKARALI",
+   "title": "AKARALI Tongkat Ali with Physta (1.5% eurycomanone), 60 Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "tribulus": {
+  "P": {
+   "asin": "B00A2FZF0S",
+   "brand": "Optimum Nutrition",
+   "title": "Optimum Nutrition Tribulus 625 (per 2 capsules), 100 Capsules",
+   "price": null,
+   "units": 100.0,
+   "perDay": 2.0
+  }
+ },
+ "zinc": {
+  "P": {
+   "asin": "B0797NSHQX",
+   "brand": "Thorne",
+   "title": "THORNE Zinc Picolinate 15 mg (NSF Contents Certified), 60 Capsules",
+   "price": 15.0,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B0000DJAPU",
+   "brand": "Nature Made",
+   "title": "Nature Made Zinc 30 mg (zinc gluconate, USP Verified), 100 Tablets",
+   "price": 4.14,
+   "units": 100.0,
+   "perDay": 1.0
+  }
+ },
+ "fenugreek": {
+  "P": {
+   "asin": "B08NZ39151",
+   "brand": "MST",
+   "title": "MST Testofen Fenugreek Seed Extract 600 mg (BSCG Certified Drug Free), 30 Capsules",
+   "price": 27.98,
+   "units": 30.0,
+   "perDay": 1.0
+  }
+ },
+ "boron": {
+  "P": {
+   "asin": "B0054RNNQM",
+   "brand": "Life Extension",
+   "title": "Life Extension Boron 3 mg, 100 Vegetarian Capsules",
+   "price": null,
+   "units": 100.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B00093D2NU",
+   "brand": "NOW Foods",
+   "title": "NOW Boron 3 mg (Bororganic glycine), 250 Veg Caps",
+   "price": null,
+   "units": 250.0,
+   "perDay": 1.0
+  }
+ },
+ "soy-isoflavones": {
+  "F": {
+   "asin": "B0013OW4WE",
+   "brand": "NOW Foods",
+   "title": "NOW Soy Isoflavones 150 mg (60 mg isoflavones/cap), 120 Veg Caps",
+   "price": 19.45,
+   "units": 120,
+   "perDay": 1
+  },
+  "P": {
+   "asin": "B000QIY5GG",
+   "brand": "Life Extension",
+   "title": "Life Extension Super Absorbable Soy Isoflavones (54 mg isoflavones/cap), 30 Capsules",
+   "price": 14.7,
+   "units": 30,
+   "perDay": 1
+  }
+ },
+ "calcium": {
+  "F": {
+   "asin": "B0043ZLTT4",
+   "brand": "Citracal",
+   "title": "Citracal Petites Calcium Citrate 400 mg + D3 (per 2 caplets), 200 Caplets",
+   "price": null,
+   "units": 200.0,
+   "perDay": 2.0
+  },
+  "P": {
+   "asin": "B00172XUWU",
+   "brand": "Pure Encapsulations",
+   "title": "Pure Encapsulations Calcium (Citrate), 180 Capsules",
+   "price": null,
+   "units": 180.0,
+   "perDay": 2.0
+  }
+ },
+ "err-731": {
+  "P": {
+   "asin": "B005NKRJWE",
+   "brand": "Metagenics",
+   "title": "Metagenics Estrovera (ERr 731), 30 Tablets",
+   "price": null,
+   "units": 30.0,
+   "perDay": 1.0
+  }
+ },
+ "black-cohosh": {
+  "P": {
+   "asin": "B000A2RPXS",
+   "brand": "Remifemin",
+   "title": "Remifemin Black Cohosh (estrogen-free, made in Germany), 120 Tablets",
+   "price": null,
+   "units": 120.0,
+   "perDay": 2.0
+  }
+ },
+ "vitamin-b6": {
+  "P": {
+   "asin": "B000KJPPTC",
+   "brand": "Thorne",
+   "title": "THORNE Pyridoxal 5'-Phosphate (active B6, 33.8 mg), 180 Capsules",
+   "price": 56.0,
+   "units": 180.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B08YS9T41V",
+   "brand": "Nutricost",
+   "title": "Nutricost P5P Vitamin B6 50 mg, 240 Capsules",
+   "price": null,
+   "units": 240.0,
+   "perDay": 1.0
+  }
+ },
+ "vitex": {
+  "P": {
+   "asin": "B003VT3YP0",
+   "brand": "Gaia Herbs",
+   "title": "Gaia Herbs Vitex Berry (organic chasteberry extract), 60 Vegan Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 2.0
+  }
+ },
+ "myo-inositol": {
+  "P": {
+   "asin": "B0CT6LK1JS",
+   "brand": "Theralogix",
+   "title": "Theralogix Ovasitol Inositol Powder 40:1 (NSF Certified), canister",
+   "price": 69.34,
+   "units": null,
+   "perDay": null
+  },
+  "F": {
+   "asin": "B0BC27QBGQ",
+   "brand": "Nutricost",
+   "title": "Nutricost Myo-Inositol & D-Chiro Inositol (2,000 mg + 50 mg per 4 caps), 120 Capsules",
+   "price": 11.96,
+   "units": 120.0,
+   "perDay": 4.0
+  }
+ },
+ "ginger": {
+  "F": {
+   "asin": "B073RP5GGB",
+   "brand": "Nutricost",
+   "title": "Nutricost Ginger Root Extract 550 mg (4:1), 240 Capsules",
+   "price": 13.46,
+   "units": 240.0,
+   "perDay": 2.0
+  },
+  "P": {
+   "asin": "B0002IHEX6",
+   "brand": "NOW Foods",
+   "title": "NOW Ginger Root Extract 250 mg (5% gingerols), 90 Veg Caps",
+   "price": null,
+   "units": 90.0,
+   "perDay": 4
+  }
+ },
+ "whey-protein": {
+  "P": {
+   "asin": "B0CQ32D39X",
+   "brand": "Transparent Labs",
+   "title": "Transparent Labs 100% Grass-Fed Whey Protein Isolate, 30 Servings",
+   "price": 64.99,
+   "units": 30.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B07DJL1PJT",
+   "brand": "Optimum Nutrition",
+   "title": "Optimum Nutrition Gold Standard 100% Whey, 5 lb (about 73 servings)",
+   "price": 114.99,
+   "units": 73.0,
+   "perDay": 1.0
+  }
+ },
+ "beta-alanine": {
+  "P": {
+   "asin": "B06XKWQ5NW",
+   "brand": "Thorne",
+   "title": "THORNE Beta Alanine-SR (sustained release), 120 Tablets",
+   "price": null,
+   "units": 120.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B07BTGCJTW",
+   "brand": "Nutricost",
+   "title": "Nutricost Beta Alanine Powder, 500 g (about 156 x 3.2 g servings)",
+   "price": null,
+   "units": 156.0,
+   "perDay": 1.0
+  }
+ },
+ "hmb": {
+  "P": {
+   "asin": "B000GIPJ16",
+   "brand": "Optimum Nutrition",
+   "title": "Optimum Nutrition HMB 1000 mg, 90 Capsules",
+   "price": null,
+   "units": 90.0,
+   "perDay": 3.0
+  },
+  "F": {
+   "asin": "B012BDHRSQ",
+   "brand": "NOW Foods",
+   "title": "NOW Sports HMB 500 mg, 120 Veg Caps",
+   "price": null,
+   "units": 120.0,
+   "perDay": 6.0
+  }
+ },
+ "beetroot": {
+  "P": {
+   "asin": "B00JM0TBIQ",
+   "brand": "HumanN",
+   "title": "HumanN BeetElite Pre-Workout Beet Crystals, Black Cherry, 7.1 oz",
+   "price": null,
+   "units": 30.0,
+   "perDay": 1.0
+  }
+ },
+ "electrolytes": {
+  "P": {
+   "asin": "B085LR9BM2",
+   "brand": "LMNT",
+   "title": "LMNT Zero Sugar Electrolytes, Raw Unflavored, 30 Sticks",
+   "price": 45.0,
+   "units": 30.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B0DP1BVTBP",
+   "brand": "Nuun",
+   "title": "Nuun Sport Electrolyte Tablets, Variety Pack, 30 Count",
+   "price": null,
+   "units": 30.0,
+   "perDay": 1.0
+  }
+ },
+ "sodium-bicarbonate": {
+  "F": {
+   "asin": "B000PYF8VM",
+   "brand": "Arm & Hammer",
+   "title": "Arm & Hammer Pure Baking Soda (sodium bicarbonate), 1 lb",
+   "price": null,
+   "units": null,
+   "perDay": null
+  }
+ },
+ "curcumin": {
+  "P": {
+   "asin": "B01D8V0962",
+   "brand": "Thorne",
+   "title": "THORNE Curcumin Phytosome (Meriva) Sustained Release, 120 Capsules",
+   "price": 49.0,
+   "units": 120.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B008YDH4HM",
+   "brand": "Doctor's Best",
+   "title": "Doctor's Best Curcumin Phytosome with Meriva 500 mg, 180 Veggie Caps",
+   "price": 54.99,
+   "units": 180.0,
+   "perDay": 1.0
+  }
+ },
+ "ors": {
+  "P": {
+   "asin": "B00PM08H62",
+   "brand": "DripDrop",
+   "title": "DripDrop ORS Electrolyte Hydration Powder Sticks, Lemon, 8 Count",
+   "price": 19.99,
+   "units": 8,
+   "perDay": null
+  },
+  "F": {
+   "asin": "B0BT2TW1WG",
+   "brand": "TRIORAL",
+   "title": "TRIORAL Oral Rehydration Salts (WHO-style formula), 15 Packets",
+   "price": null,
+   "units": 15.0,
+   "perDay": null
+  }
+ },
+ "coconut-water": {
+  "F": {
+   "asin": "B009AS4DEW",
+   "brand": "Navitas Organics",
+   "title": "Navitas Organics Coconut Water Powder, 5.8 oz (15 servings)",
+   "price": null,
+   "units": 15.0,
+   "perDay": null
+  }
+ },
+ "vitamin-c": {
+  "P": {
+   "asin": "B09FYFM7N3",
+   "brand": "Thorne",
+   "title": "THORNE Vitamin C 500 mg with Citrus Bioflavonoids (NSF Contents Certified), 90 Capsules",
+   "price": 23.0,
+   "units": 90.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B0000DJASS",
+   "brand": "Nature Made",
+   "title": "Nature Made Vitamin C 500 mg (USP Verified) Tablets",
+   "price": null,
+   "units": 250.0,
+   "perDay": 1.0
+  }
+ },
+ "elderberry": {
+  "P": {
+   "asin": "B001F1PPTO",
+   "brand": "Sambucol",
+   "title": "Sambucol Black Elderberry Syrup, Original Formula, 4 fl oz",
+   "price": null,
+   "units": null,
+   "perDay": null
+  },
+  "F": {
+   "asin": "B07HSGBKLX",
+   "brand": "Nature's Way",
+   "title": "Nature's Way Sambucus Original Elderberry Syrup, 4 fl oz",
+   "price": 8.99,
+   "units": null,
+   "perDay": null
+  }
+ },
+ "probiotics": {
+  "P": {
+   "asin": "B075NFKLRJ",
+   "brand": "Culturelle",
+   "title": "Culturelle Daily Probiotic (Lactobacillus rhamnosus GG, 10 billion CFU), 60 Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "psyllium": {
+  "P": {
+   "asin": "B0013I4WJS",
+   "brand": "Metamucil",
+   "title": "Metamucil Psyllium Husk Powder (original texture, contains sugar), 114 servings",
+   "price": 31.49,
+   "units": 114,
+   "perDay": 1
+  },
+  "F": {
+   "asin": "B002RWUNYM",
+   "brand": "NOW Foods",
+   "title": "NOW Psyllium Husk Powder, 24 oz (about 76 servings)",
+   "price": 17.39,
+   "units": 76.0,
+   "perDay": 1.0
+  }
+ },
+ "peppermint-oil": {
+  "P": {
+   "asin": "B00Z7OIKXS",
+   "brand": "IBgard",
+   "title": "IBgard Peppermint Oil (sustained-release microspheres), 48 Capsules",
+   "price": null,
+   "units": 48.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B00NMPM2V0",
+   "brand": "Heather's Tummy Tamers",
+   "title": "Heather's Tummy Tamers Enteric Peppermint Oil Capsules (with fennel & ginger oil), 90 Count",
+   "price": null,
+   "units": 90.0,
+   "perDay": 1.0
+  }
+ },
+ "l-glutamine": {
+  "P": {
+   "asin": "B000FGWDL8",
+   "brand": "Thorne",
+   "title": "THORNE L-Glutamine Powder (NSF Certified for Sport), 90 Servings",
+   "price": 67.0,
+   "units": 90.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B01EVOOBIW",
+   "brand": "Nutricost",
+   "title": "Nutricost L-Glutamine Powder, 1 kg (200 servings)",
+   "price": 23.96,
+   "units": 200.0,
+   "perDay": 1.0
+  }
+ },
+ "glucosamine-chondroitin": {
+  "P": {
+   "asin": "B0889HVGNQ",
+   "brand": "Cosamin",
+   "title": "Nutramax Cosamin DS Glucosamine + Chondroitin, 180 Capsules",
+   "price": null,
+   "units": 180,
+   "perDay": 3.0
+  },
+  "F": {
+   "asin": "B07FSWT7ZZ",
+   "brand": "Nature Made",
+   "title": "Nature Made TripleFlex Triple Strength (glucosamine + chondroitin + MSM), 200 Caplets",
+   "price": null,
+   "units": 200.0,
+   "perDay": 2.0
+  }
+ },
+ "uc-ii": {
+  "P": {
+   "asin": "B014MHI0P8",
+   "brand": "NOW Foods",
+   "title": "NOW UC-II Type II Collagen (undenatured, 40 mg), 120 Veg Caps",
+   "price": null,
+   "units": 120.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B0G457SS6C",
+   "brand": "Nutricost",
+   "title": "Nutricost UC-II Collagen 40 mg, 120 Capsules",
+   "price": null,
+   "units": 120.0,
+   "perDay": 1.0
+  }
+ },
+ "vitamin-k2": {
+  "F": {
+   "asin": "B0CPNZMG5B",
+   "brand": "Sports Research",
+   "title": "Sports Research Vitamin K2 (MK-7) 100 mcg, 120 Veggie Softgels",
+   "price": null,
+   "units": 120.0,
+   "perDay": 1.0
+  },
+  "P": {
+   "asin": "B0013OVVFA",
+   "brand": "Jarrow Formulas",
+   "title": "Jarrow MK-7 90 mcg (vitamin K2), 60 Softgels",
+   "price": 18.74,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "collagen-peptides": {
+  "P": {
+   "asin": "B00K6JUG4K",
+   "brand": "Vital Proteins",
+   "title": "Vital Proteins Collagen Peptides Powder, Unflavored, 20 oz (27 servings)",
+   "price": 30.09,
+   "units": 27.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B00XQ2XGAA",
+   "brand": "Sports Research",
+   "title": "Sports Research Collagen Peptides, Unflavored, 16 oz (41 servings)",
+   "price": 26.36,
+   "units": 41.0,
+   "perDay": 1.0
+  }
+ },
+ "plant-sterols": {
+  "P": {
+   "asin": "B008I2JVB6",
+   "brand": "Nature Made",
+   "title": "Nature Made CholestOff Plus (plant sterols/stanols), 100 Softgels",
+   "price": null,
+   "units": 100.0,
+   "perDay": 4.0
+  }
+ },
+ "aged-garlic": {
+  "P": {
+   "asin": "B00012NGIA",
+   "brand": "Kyolic",
+   "title": "Kyolic Aged Garlic Extract Formula 100, 300 Capsules",
+   "price": null,
+   "units": 300.0,
+   "perDay": 4.0
+  }
+ },
+ "berberine": {
+  "P": {
+   "asin": "B0HMY2X78H",
+   "brand": "Thorne",
+   "title": "THORNE Berberine (phytosome + HCl), 120 Capsules",
+   "price": null,
+   "units": 120.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B079GH6V2Z",
+   "brand": "Nutricost",
+   "title": "Nutricost Berberine HCl 600 mg, 60 Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 2.0
+  }
+ },
+ "ceylon-cinnamon": {
+  "F": {
+   "asin": "B07W4MLXL7",
+   "brand": "Nutricost",
+   "title": "Nutricost Organic Ceylon Cinnamon 1,200 mg per serving, 150 Capsules",
+   "price": 15.95,
+   "units": 150.0,
+   "perDay": 2.0
+  }
+ },
+ "chromium": {
+  "P": {
+   "asin": "B000FGXNXA",
+   "brand": "Thorne",
+   "title": "THORNE Chromium Picolinate 500 mcg, 60 Capsules",
+   "price": 20.0,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B0019LPNLK",
+   "brand": "NOW Foods",
+   "title": "NOW Chromium Picolinate 200 mcg, 250 Veg Caps",
+   "price": 11.39,
+   "units": 250.0,
+   "perDay": 1.0
+  }
+ },
+ "glucomannan": {
+  "P": {
+   "asin": "B00020HQYG",
+   "brand": "Nature's Way",
+   "title": "Nature's Way Glucomannan (konjac root), 100 Capsules",
+   "price": null,
+   "units": 100.0,
+   "perDay": 3.0
+  },
+  "F": {
+   "asin": "B000MGWI02",
+   "brand": "NOW Foods",
+   "title": "NOW Glucomannan 575 mg, 180 Veg Caps",
+   "price": null,
+   "units": 180.0,
+   "perDay": 3.0
+  }
+ },
+ "green-tea-extract": {
+  "P": {
+   "asin": "B000MYW2ZA",
+   "brand": "Life Extension",
+   "title": "Life Extension Decaffeinated Mega Green Tea Extract (326 mg EGCG), 100 Capsules",
+   "price": null,
+   "units": 100.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B001DNV5CA",
+   "brand": "NOW Foods",
+   "title": "NOW EGCg Green Tea Extract 400 mg (200 mg EGCG), 180 Veg Caps",
+   "price": null,
+   "units": 180.0,
+   "perDay": 1.0
+  }
+ },
+ "b-complex": {
+  "P": {
+   "asin": "B01AYZ9G3M",
+   "brand": "Thorne",
+   "title": "THORNE Basic B Complex (active B vitamins), 60 Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B005D0DTS2",
+   "brand": "Nature Made",
+   "title": "Nature Made Super B Complex with Vitamin C (USP Verified), 140 Tablets",
+   "price": null,
+   "units": 140.0,
+   "perDay": 1.0
+  }
+ },
+ "nac": {
+  "P": {
+   "asin": "B000FGZG3A",
+   "brand": "Thorne",
+   "title": "THORNE NAC 500 mg (N-Acetylcysteine), 90 Capsules",
+   "price": 33.0,
+   "units": 90.0,
+   "perDay": 2
+  },
+  "F": {
+   "asin": "B0013OW0NC",
+   "brand": "NOW Foods",
+   "title": "NOW NAC 600 mg (with selenium & molybdenum), 100 Capsules",
+   "price": 18.75,
+   "units": 100,
+   "perDay": 2
+  }
+ },
+ "milk-thistle": {
+  "P": {
+   "asin": "B000I4FCAG",
+   "brand": "Jarrow Formulas",
+   "title": "Jarrow Milk Thistle 150 mg (80% silymarin), 100 Veggie Capsules",
+   "price": null,
+   "units": 100.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B0041U92AY",
+   "brand": "NOW Foods",
+   "title": "NOW Silymarin Milk Thistle Extract 300 mg, 200 Veg Caps",
+   "price": null,
+   "units": 200.0,
+   "perDay": 1.0
+  }
+ },
+ "hovenia-dhm": {
+  "P": {
+   "asin": "B0767N448Q",
+   "brand": "Double Wood",
+   "title": "Double Wood DHM 300 mg, 50 Capsules",
+   "price": null,
+   "units": 50.0,
+   "perDay": null
+  },
+  "F": {
+   "asin": "B0D6X12V7X",
+   "brand": "Nutricost",
+   "title": "Nutricost Dihydromyricetin (DHM) 350 mg, 90 Capsules",
+   "price": null,
+   "units": 90.0,
+   "perDay": null
+  }
+ },
+ "lutein-zeaxanthin": {
+  "P": {
+   "asin": "B00L9TK484",
+   "brand": "Doctor's Best",
+   "title": "Doctor's Best Lutein 20 mg with Zeaxanthin (Lutemax 2020), 180 Softgels",
+   "price": null,
+   "units": 180.0,
+   "perDay": 1.0
+  }
+ },
+ "astaxanthin": {
+  "P": {
+   "asin": "B097F6NJ6C",
+   "brand": "Nutrex Hawaii",
+   "title": "Nutrex Hawaii BioAstin Hawaiian Astaxanthin 12 mg, 60 Softgels",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B00J2GBIU4",
+   "brand": "Sports Research",
+   "title": "Sports Research Vegan Astaxanthin 12 mg, 60 Softgels",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "bilberry": {
+  "P": {
+   "asin": "B0001SXFDK",
+   "brand": "Nature's Way",
+   "title": "Nature's Way Premium Extract Bilberry (160 mg per 2 caps, 25% anthocyanins), 60 Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 2.0
+  }
+ },
+ "hyaluronic-acid": {
+  "F": {
+   "asin": "B000PWGDZ4",
+   "brand": "NOW Foods",
+   "title": "NOW Hyaluronic Acid 100 mg Double Strength (with L-proline & ALA), 60 Veg Caps",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "saw-palmetto": {
+  "P": {
+   "asin": "B00S49K2H0",
+   "brand": "Nature's Way",
+   "title": "Nature's Way Saw Palmetto Standardized Extract 160 mg, 60 Softgels",
+   "price": null,
+   "units": 60.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B0013OXII8",
+   "brand": "NOW Foods",
+   "title": "NOW Saw Palmetto Extract 320 mg (with pumpkin seed oil), 90 Softgels",
+   "price": null,
+   "units": 90.0,
+   "perDay": 1.0
+  }
+ },
+ "nicotinamide-riboside": {
+  "P": {
+   "asin": "B08WPXPTD8",
+   "brand": "Thorne",
+   "title": "THORNE NiaCel 400 (nicotinamide riboside, NSF Certified for Sport), 60 Capsules",
+   "price": 74.0,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B07TK4VYWS",
+   "brand": "Tru Niagen",
+   "title": "Tru Niagen Nicotinamide Riboside 300 mg (NSF Certified for Sport), 90 Capsules",
+   "price": 101.6,
+   "units": 90.0,
+   "perDay": 1.0
+  }
+ },
+ "iodine": {
+  "P": {
+   "asin": "B0064RYTY6",
+   "brand": "Pure Encapsulations",
+   "title": "Pure Encapsulations Iodine (potassium iodide) 225 mcg, 60 Capsules",
+   "price": null,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "biotin": {
+  "F": {
+   "asin": "B01D6AQQQC",
+   "brand": "Nature Made",
+   "title": "Nature Made Biotin 1000 mcg, 120 Softgels",
+   "price": 12.28,
+   "units": 120.0,
+   "perDay": 1.0
+  }
+ },
+ "riboflavin": {
+  "P": {
+   "asin": "B00FL3H9NM",
+   "brand": "Seeking Health",
+   "title": "Seeking Health Riboflavin (B2) 400 mg, 60 Vegetarian Capsules",
+   "price": 25.0,
+   "units": 60.0,
+   "perDay": 1.0
+  }
+ },
+ "quercetin": {
+  "P": {
+   "asin": "B0797DQTVZ",
+   "brand": "Thorne",
+   "title": "THORNE Quercetin Phytosome, Highly Bioavailable Quercetin, 60 Capsules",
+   "price": 46.0,
+   "units": 60.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B08XP3JG38",
+   "brand": "Vitamatic",
+   "title": "Vitamatic Quercetin 500 mg, 120 Vegetarian Capsules",
+   "price": 19.99,
+   "units": 120.0,
+   "perDay": 1.0
+  }
+ },
+ "beta-sitosterol": {
+  "P": {
+   "asin": "B001716MNK",
+   "brand": "Pure Encapsulations",
+   "title": "Pure Encapsulations Beta-Sitosterol, 270 Capsules",
+   "price": 55.0,
+   "units": 270.0,
+   "perDay": 2.0
+  },
+  "F": {
+   "asin": "B01LZV18FL",
+   "brand": "Nature's Potent",
+   "title": "Nature's Potent Beta Sitosterol (500 mg), 90 Tablets",
+   "price": 32.95,
+   "units": 90.0,
+   "perDay": 1.0
+  }
+ },
+ "lycopene": {
+  "P": {
+   "asin": "B0002ZH83A",
+   "brand": "Healthy Origins",
+   "title": "Healthy Origins Lycopene 15 mg, Natural Tomato, 180 Softgels",
+   "price": 29.99,
+   "units": 180.0,
+   "perDay": 1.0
+  }
+ },
+ "feverfew": {
+  "P": {
+   "asin": "B00IM56K0O",
+   "brand": "Swanson",
+   "title": "Swanson Feverfew 380 mg, 100 Capsules",
+   "price": 11.09,
+   "units": 100.0,
+   "perDay": 1.0
+  },
+  "F": {
+   "asin": "B001F0R6BU",
+   "brand": "NOW Foods",
+   "title": "NOW Supplements Feverfew with 0.5%-0.7% Parthenolide, 100 Veg Caps",
+   "price": 10.79,
+   "units": 100.0,
+   "perDay": 1.0
+  }
+ },
+ "butterbur": {
+  "P": {
+   "asin": "B004INBW52",
+   "brand": "Integrative Therapeutics",
+   "title": "Integrative Therapeutics Petadolex (PA-free butterbur), 60 Softgels",
+   "price": 61.0,
+   "units": 60.0,
+   "perDay": 2.0
+  }
+ }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stackwise-supplement-stacks.stuff4rad.workers.dev/sitemap.xml

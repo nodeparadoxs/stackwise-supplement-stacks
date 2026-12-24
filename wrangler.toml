@@ -1,0 +1,16 @@
+# Cloudflare Worker + Static Assets. Deploy with wrangler (needs `wrangler login` or CLOUDFLARE_API_TOKEN),
+# or via the Cloudflare API. Build first: node src/generate.js && node cf/gen-asins.js
+name = "stackwise-supplement-stacks"
+main = "cf/worker.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[assets]
+directory = "./site"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+run_worker_first = ["/api/*"]
+
+[triggers]
+crons = ["0 9 * * *"]

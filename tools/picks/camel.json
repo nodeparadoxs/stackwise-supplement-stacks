@@ -1,0 +1,1206 @@
+{
+ "B084JVN2VT": {
+  "image": "https://m.media-amazon.com/images/I/61nq8sx6kPL.jpg",
+  "price": 55.96,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": "amazon page fetched; 3rd party new"
+ },
+ "B0797BLW59": {
+  "image": "https://m.media-amazon.com/images/I/61dlsS74yhL.jpg",
+  "price": 68.0,
+  "priceDate": "2026-01-15",
+  "status": "ok",
+  "note": ""
+ },
+ "B00TXY32FY": {
+  "image": "https://m.media-amazon.com/images/I/61VAHU-oGOL.jpg",
+  "price": 15.96,
+  "priceDate": "2026-11-19",
+  "status": "ok",
+  "note": ""
+ },
+ "B0CVNDCTNT": {
+  "image": "https://m.media-amazon.com/images/I/717WY8Fl-mL.jpg",
+  "price": 13.68,
+  "priceDate": "2026-11-19",
+  "status": "ok",
+  "note": ""
+ },
+ "B01EVVQX9U": {
+  "image": "https://m.media-amazon.com/images/I/71L-lpp46XL.jpg",
+  "price": 29.37,
+  "priceDate": "2026-11-24",
+  "status": "ok",
+  "note": ""
+ },
+ "B07978VPPH": {
+  "image": "https://m.media-amazon.com/images/I/71-lmdLaYmL.jpg",
+  "price": 37.4,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B00B9AM45Y": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "no longer tracked; replace with B0006NZPGA"
+ },
+ "B0006NZPGA": {
+  "image": "https://m.media-amazon.com/images/I/715b8TuTN0L.jpg",
+  "price": 25.99,
+  "priceDate": "2026-08-10",
+  "status": "ok",
+  "note": ""
+ },
+ "B07RFZ8TX2": {
+  "image": "https://m.media-amazon.com/images/I/714khNp+bVL.jpg",
+  "price": 15.0,
+  "priceDate": "2026-11-20",
+  "status": "ok",
+  "note": ""
+ },
+ "B0013OQEHU": {
+  "image": "https://m.media-amazon.com/images/I/71bkufoO8QL.jpg",
+  "price": 35.94,
+  "priceDate": "2026-11-21",
+  "status": "ok",
+  "note": ""
+ },
+ "B076XDRNWH": {
+  "image": "https://m.media-amazon.com/images/I/61xha0f5deL.jpg",
+  "price": 11.21,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B0767MS2KF": {
+  "image": "https://m.media-amazon.com/images/I/617YEuyKeCL.jpg",
+  "price": 19.95,
+  "priceDate": "2023-06-15",
+  "status": "old",
+  "note": "last price 2023"
+ },
+ "B089NB9KRH": {
+  "image": "https://m.media-amazon.com/images/I/61FQGMLq7FL.jpg",
+  "price": 14.96,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B00OACOCTY": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "no longer updated; try B08S448CYC"
+ },
+ "B08JQQ2RM4": {
+  "image": "https://m.media-amazon.com/images/I/61WUJdTsJfL.jpg",
+  "price": 12.71,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B08S448CYC": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "pack of 4, last 2022"
+ },
+ "B001ES8FYU": {
+  "image": "https://m.media-amazon.com/images/I/61Q81-GPmYL.jpg",
+  "price": 21.99,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": "amazon.com/dp page in stock, ships from Amazon; camel lags"
+ },
+ "B004JO4EFU": {
+  "image": "https://m.media-amazon.com/images/I/71j16H05m+L.jpg",
+  "price": 42.58,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B000VYQK4A": {
+  "image": "https://m.media-amazon.com/images/I/71i0iTLSciL.jpg",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "out of stock since 2024"
+ },
+ "B00QSDOM0M": {
+  "image": "",
+  "price": 9.99,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": "verified on amazon.com/dp; no image"
+ },
+ "B01AE5REM2": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "listing ingredients show a multi-herb blend; dropped"
+ },
+ "B005P0U7TY": {
+  "image": "https://m.media-amazon.com/images/I/71BxWeDtnQL.jpg",
+  "price": 19.11,
+  "priceDate": "2026-11-24",
+  "status": "ok",
+  "note": ""
+ },
+ "B0073BVJ8Q": {
+  "image": "https://m.media-amazon.com/images/I/81we7F5baDL.jpg",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "out of stock since Jan 2025"
+ },
+ "B0013OXFF4": {
+  "image": "https://m.media-amazon.com/images/I/41m5uvBxN+L._SL500_.jpg",
+  "price": 22.99,
+  "priceDate": "2026-11-24",
+  "status": "ok",
+  "note": ""
+ },
+ "B07DX89ZHN": {
+  "image": "https://m.media-amazon.com/images/I/61zNAqRyQ5L.jpg",
+  "price": 26.04,
+  "priceDate": "2026-11-19",
+  "status": "ok",
+  "note": "actually 90 count"
+ },
+ "B002CQU54Q": {
+  "image": "https://m.media-amazon.com/images/I/61gdAMgopLL.jpg",
+  "price": 39.99,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B00I0812HY": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "redirects to B009KTUGSS"
+ },
+ "B0842DJJYC": {
+  "image": "https://m.media-amazon.com/images/I/61ML3H+JFdL.jpg",
+  "price": 21.56,
+  "priceDate": "2026-11-19",
+  "status": "ok",
+  "note": ""
+ },
+ "B0BT8475DS": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "is a pack of 12, out of stock"
+ },
+ "B0013OXFTU": {
+  "image": "https://m.media-amazon.com/images/I/71EZggqWTuL.jpg",
+  "price": 36.99,
+  "priceDate": "2026-11-20",
+  "status": "ok",
+  "note": ""
+ },
+ "B00029F4SM": {
+  "image": "https://m.media-amazon.com/images/I/61bv0TUoUsL.jpg",
+  "price": 32.9,
+  "priceDate": "2026-11-23",
+  "status": "ok",
+  "note": ""
+ },
+ "B002Y27JYM": {
+  "image": "https://m.media-amazon.com/images/I/71rzQNqGTaL.jpg",
+  "price": 8.44,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B0013OQEO8": {
+  "image": "https://m.media-amazon.com/images/I/71i-9gwXQkL.jpg",
+  "price": 18.34,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B079K32QB6": {
+  "image": "https://m.media-amazon.com/images/I/61+wI+q6g+L.jpg",
+  "price": 11.96,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B0058HWV9S": {
+  "image": "https://m.media-amazon.com/images/I/71UUiHgreUL.jpg",
+  "price": 37.2,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B000BD0RT0": {
+  "image": "https://m.media-amazon.com/images/I/61A-zRQCJiL.jpg",
+  "price": 23.99,
+  "priceDate": "2026-07-02",
+  "status": "ok",
+  "note": "scanned 7h ago"
+ },
+ "B007TYY2JA": {
+  "image": "https://m.media-amazon.com/images/I/81QOvXIw7kL.jpg",
+  "price": 15.17,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B0GVTHH53W": {
+  "image": "https://m.media-amazon.com/images/I/71waLTeamqL.jpg",
+  "price": 31.99,
+  "priceDate": "2026-10-23",
+  "status": "ok",
+  "note": ""
+ },
+ "B092CRKT4W": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "last scan 2021"
+ },
+ "B004U3Y8NI": {
+  "image": "https://m.media-amazon.com/images/I/71QYkDP2AhL.jpg",
+  "price": 9.49,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B0797H3VQS": {
+  "image": "https://m.media-amazon.com/images/I/71s6T6MSgJL.jpg",
+  "price": 17.0,
+  "priceDate": "2026-01-15",
+  "status": "ok",
+  "note": "camel lags; 3P only"
+ },
+ "B000VYVU9K": {
+  "image": "https://m.media-amazon.com/images/I/71VBw0KRFjL.jpg",
+  "price": 12.5,
+  "priceDate": "2026-02-03",
+  "status": "ok",
+  "note": "camel lags"
+ },
+ "B005DEK990": {
+  "image": "https://m.media-amazon.com/images/I/71eIYzKBfXL.jpg",
+  "price": 10.73,
+  "priceDate": "2026-11-09",
+  "status": "ok",
+  "note": ""
+ },
+ "B0016BX8O2": {
+  "image": "https://m.media-amazon.com/images/I/713wcUgnHdL.jpg",
+  "price": 28.0,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B0013OVZJW": {
+  "image": "https://m.media-amazon.com/images/I/71NGfz0icuL.jpg",
+  "price": 16.53,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B0F1W8HKPP": {
+  "image": "https://m.media-amazon.com/images/I/61aYuhDN7qL.jpg",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "out of stock since Jun 2026"
+ },
+ "B00UV5AJ00": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "404"
+ },
+ "B002BKW1YA": {
+  "image": "https://m.media-amazon.com/images/I/7139QLadyhL.jpg",
+  "price": 24.0,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B005BU2KRU": {
+  "image": "https://m.media-amazon.com/images/I/71L0G2i-MtL.jpg",
+  "price": 13.89,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B09DGTBBSF": {
+  "image": "https://m.media-amazon.com/images/I/71dHPR-2TwL.jpg",
+  "price": 20.95,
+  "priceDate": "2026-11-19",
+  "status": "ok",
+  "note": ""
+ },
+ "B00014GAF4": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "no offers since 2020"
+ },
+ "B0013OXABS": {
+  "image": "https://m.media-amazon.com/images/I/71yICht2tGL.jpg",
+  "price": 31.94,
+  "priceDate": "2026-11-17",
+  "status": "ok",
+  "note": ""
+ },
+ "B072LD2NZ7": {
+  "image": "https://m.media-amazon.com/images/I/71SqQNdwVsL.jpg",
+  "price": 26.3,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B00HLJMFOW": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "camel: no offers"
+ },
+ "B001DAYJOY": {
+  "image": "https://m.media-amazon.com/images/I/71JL1rCkJNL.jpg",
+  "price": 14.17,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B003O1GK6A": {
+  "image": "https://m.media-amazon.com/images/I/71VcQ0wCYqL.jpg",
+  "price": 24.94,
+  "priceDate": "2026-11-24",
+  "status": "ok",
+  "note": ""
+ },
+ "B010RIW67O": {
+  "image": "https://m.media-amazon.com/images/I/61jazgfCgDL.jpg",
+  "price": 22.46,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B09TM2LTM5": {
+  "image": "https://m.media-amazon.com/images/I/81eTKubQCFL.jpg",
+  "price": 32.25,
+  "priceDate": "2026-11-19",
+  "status": "ok",
+  "note": ""
+ },
+ "B0B724WJT6": {
+  "image": "https://m.media-amazon.com/images/I/7154kd2aTGL.jpg",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "out of stock since Mar 2026"
+ },
+ "B00A2FZF0S": {
+  "image": "https://m.media-amazon.com/images/I/71fxYswMXOL.jpg",
+  "price": 15.03,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B0797NSHQX": {
+  "image": "https://m.media-amazon.com/images/I/61umF3J2M2L.jpg",
+  "price": 15.0,
+  "priceDate": "2026-01-14",
+  "status": "ok",
+  "note": "camel lags"
+ },
+ "B0000DJAPU": {
+  "image": "https://m.media-amazon.com/images/I/719DGgJJfqL.jpg",
+  "price": 4.14,
+  "priceDate": "2026-11-21",
+  "status": "ok",
+  "note": ""
+ },
+ "B08NZ39151": {
+  "image": "https://m.media-amazon.com/images/I/61mEDvuqk+L.jpg",
+  "price": 27.98,
+  "priceDate": "",
+  "status": "search",
+  "note": "camel stale; price from search index"
+ },
+ "B0054RNNQM": {
+  "image": "",
+  "price": 5.25,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": "verified on amazon.com/dp; no image"
+ },
+ "B00093D2NU": {
+  "image": "https://m.media-amazon.com/images/I/71Q-Pz3ipCL.jpg",
+  "price": 11.99,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B005P0XD04": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "404"
+ },
+ "B0043ZLTT4": {
+  "image": "https://m.media-amazon.com/images/I/71f8vhrKcaL.jpg",
+  "price": 10.92,
+  "priceDate": "2026-11-23",
+  "status": "ok",
+  "note": ""
+ },
+ "B00172XUWU": {
+  "image": "https://m.media-amazon.com/images/I/71pFiKG1M6L.jpg",
+  "price": 26.0,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B005NKRJWE": {
+  "image": "https://m.media-amazon.com/images/I/714xLEJ6DIL.jpg",
+  "price": 31.96,
+  "priceDate": "2026-11-19",
+  "status": "ok",
+  "note": ""
+ },
+ "B000A2RPXS": {
+  "image": "https://m.media-amazon.com/images/I/61JJEmYTtdL.jpg",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "out of stock; try B0CRKW8DFJ"
+ },
+ "B000KJPPTC": {
+  "image": "https://m.media-amazon.com/images/I/71cvOTqVfDL.jpg",
+  "price": 56.0,
+  "priceDate": "2026-01-15",
+  "status": "ok",
+  "note": "camel lags"
+ },
+ "B0CRKW8DFJ": {
+  "image": "https://m.media-amazon.com/images/I/61fjjqNkIWL.jpg",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "out of stock since Apr 2026"
+ },
+ "B08YS9T41V": {
+  "image": "https://m.media-amazon.com/images/I/610Twya5-uL.jpg",
+  "price": 12.71,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B003VT3YP0": {
+  "image": "https://m.media-amazon.com/images/I/71v2jGQUInL.jpg",
+  "price": 19.79,
+  "priceDate": "2026-10-10",
+  "status": "ok",
+  "note": ""
+ },
+ "B078GVS65S": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "no longer updated; try B0CT6LK1JS"
+ },
+ "B07YYM6FDL": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "last price Nov 2025"
+ },
+ "B0009ETA8K": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": ""
+ },
+ "B0002IHEX6": {
+  "image": "https://m.media-amazon.com/images/I/71ajNsHaHaL.jpg",
+  "price": 10.09,
+  "priceDate": "2026-11-22",
+  "status": "ok",
+  "note": ""
+ },
+ "B0CQ32D39X": {
+  "image": "https://m.media-amazon.com/images/I/61aqmJP8u+L.jpg",
+  "price": 58.49,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": "Milk Chocolate flavor"
+ },
+ "B0CT6LK1JS": {
+  "image": "https://m.media-amazon.com/images/I/71xkoUhujHL.jpg",
+  "price": 69.34,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B07DJL1PJT": {
+  "image": "https://m.media-amazon.com/images/I/81RdmnFb3PL.jpg",
+  "price": 108.99,
+  "priceDate": "2026-11-04",
+  "status": "ok",
+  "note": "Chocolate Peanut Butter"
+ },
+ "B06XKWQ5NW": {
+  "image": "https://m.media-amazon.com/images/I/61fTPnUBt7L.jpg",
+  "price": 46.0,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B07BTGCJTW": {
+  "image": "https://m.media-amazon.com/images/I/61qPoiNSkHL.jpg",
+  "price": 14.96,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B000GIPJ16": {
+  "image": "https://m.media-amazon.com/images/I/71Nn5yUFLcL.jpg",
+  "price": 39.99,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B012BDHRSQ": {
+  "image": "https://m.media-amazon.com/images/I/71E0FgQ6afL.jpg",
+  "price": 21.99,
+  "priceDate": "2026-11-23",
+  "status": "ok",
+  "note": ""
+ },
+ "B00JM0TBIQ": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "since 2016"
+ },
+ "B085LR9BM2": {
+  "image": "https://m.media-amazon.com/images/I/71k33txcIsL.jpg",
+  "price": 45.0,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B0DP1BVTBP": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "no Amazon offers tracked"
+ },
+ "B000PYF8VM": {
+  "image": "https://m.media-amazon.com/images/I/71-F+UiBiyL.jpg",
+  "price": 1.79,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B01D8V0962": {
+  "image": "https://m.media-amazon.com/images/I/7191sL+0YRL.jpg",
+  "price": 49.0,
+  "priceDate": "2026-01-20",
+  "status": "ok",
+  "note": "camel lags"
+ },
+ "B008YDH4HM": {
+  "image": "https://m.media-amazon.com/images/I/6134m2vrdBL.jpg",
+  "price": 56.64,
+  "priceDate": "2026-11-17",
+  "status": "ok",
+  "note": ""
+ },
+ "B01AE5GR9I": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "redirect, no buy box"
+ },
+ "B0BT2TW1WG": {
+  "image": "https://m.media-amazon.com/images/I/81vM+iMzdrL.jpg",
+  "price": 10.99,
+  "priceDate": "2026-11-13",
+  "status": "ok",
+  "note": ""
+ },
+ "B009AS4DEW": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "since 2016"
+ },
+ "B09FYFM7N3": {
+  "image": "https://m.media-amazon.com/images/I/61hwnA0hAJL.jpg",
+  "price": 23.0,
+  "priceDate": "2026-01-14",
+  "status": "ok",
+  "note": "camel lags"
+ },
+ "B0000DJASS": {
+  "image": "https://m.media-amazon.com/images/I/71c-LNdvqjL.jpg",
+  "price": 20.93,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B001F1PPTO": {
+  "image": "https://m.media-amazon.com/images/I/71lYMZL0akL.jpg",
+  "price": 9.74,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B07HSGBKLX": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "404"
+ },
+ "B075NFKLRJ": {
+  "image": "https://m.media-amazon.com/images/I/71UVrPD99pS.jpg",
+  "price": 36.89,
+  "priceDate": "2026-10-24",
+  "status": "ok",
+  "note": ""
+ },
+ "B001V9QS6O": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "since 2017"
+ },
+ "B002RWUNYM": {
+  "image": "https://m.media-amazon.com/images/I/71e4tg0j+eL.jpg",
+  "price": 17.39,
+  "priceDate": "2026-11-22",
+  "status": "ok",
+  "note": ""
+ },
+ "B01IWYIFWU": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "camel 2016; try B00Z7OIKXS"
+ },
+ "B00NMPM2V0": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "404"
+ },
+ "B000FGWDL8": {
+  "image": "https://m.media-amazon.com/images/I/61LhR9zKbgL.jpg",
+  "price": 67.0,
+  "priceDate": "2026-01-15",
+  "status": "ok",
+  "note": "camel lags"
+ },
+ "B01EVOOBIW": {
+  "image": "https://m.media-amazon.com/images/I/71JvTi+kx+L.jpg",
+  "price": 23.96,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B00005KGUB": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "last offer 2023; try B0889HVGNQ"
+ },
+ "B07FSWT7ZZ": {
+  "image": "https://m.media-amazon.com/images/I/61MGq0twt5L.jpg",
+  "price": 34.99,
+  "priceDate": "2026-10-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B014MHI0P8": {
+  "image": "https://m.media-amazon.com/images/I/71jB5FvIJxL.jpg",
+  "price": 34.25,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B0G457SS6C": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "out of stock since Jun 2026"
+ },
+ "B0CPNZMG5B": {
+  "image": "https://m.media-amazon.com/images/I/61DHtN5jK8L.jpg",
+  "price": 25.56,
+  "priceDate": "2026-11-19",
+  "status": "ok",
+  "note": ""
+ },
+ "B00K6JUG4K": {
+  "image": "https://m.media-amazon.com/images/I/71dh8ovfnrL.jpg",
+  "price": 30.09,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B00XQ2XGAA": {
+  "image": "https://m.media-amazon.com/images/I/61q6dBjie4L.jpg",
+  "price": 32.95,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B008I2JVB6": {
+  "image": "https://m.media-amazon.com/images/I/71DXII5yGSL.jpg",
+  "price": 27.76,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B00012NGIA": {
+  "image": "https://m.media-amazon.com/images/I/71ZHin-oIlL.jpg",
+  "price": 30.29,
+  "priceDate": "2026-11-22",
+  "status": "ok",
+  "note": ""
+ },
+ "B0HMY2X78H": {
+  "image": "https://m.media-amazon.com/images/I/511lRmhw3dL.jpg",
+  "price": 80.0,
+  "priceDate": "2026-11-15",
+  "status": "ok",
+  "note": ""
+ },
+ "B079GH6V2Z": {
+  "image": "https://m.media-amazon.com/images/I/61NahXTsb1L.jpg",
+  "price": 13.99,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B07W4MLXL7": {
+  "image": "https://m.media-amazon.com/images/I/71t+4ZaLA3L.jpg",
+  "price": 11.96,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B000FGXNXA": {
+  "image": "https://m.media-amazon.com/images/I/619fXLxjh1L.jpg",
+  "price": 20.0,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B0019LPNLK": {
+  "image": "https://m.media-amazon.com/images/I/71FyN+PRIuL.jpg",
+  "price": 11.39,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B00020HQYG": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "last price May 2026"
+ },
+ "B000MGWI02": {
+  "image": "https://m.media-amazon.com/images/I/71EOJm-jgVL.jpg",
+  "price": 16.19,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B000MYW2ZA": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "last price Jun 2026"
+ },
+ "B001DNV5CA": {
+  "image": "https://m.media-amazon.com/images/I/71R8y29PPLL.jpg",
+  "price": 18.77,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B01AYZ9G3M": {
+  "image": "",
+  "price": 27.0,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": "verified on amazon.com/dp; no image"
+ },
+ "B005D0DTS2": {
+  "image": "https://m.media-amazon.com/images/I/716-MAha+JL.jpg",
+  "price": 9.13,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B000FGZG3A": {
+  "image": "https://m.media-amazon.com/images/I/61IALykPEsL.jpg",
+  "price": 33.0,
+  "priceDate": "2026-01-15",
+  "status": "ok",
+  "note": "camel lags"
+ },
+ "B00O59VE70": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "since 2016"
+ },
+ "B000I4FCAG": {
+  "image": "https://m.media-amazon.com/images/I/41mZORwyLjL._SL500_.jpg",
+  "price": 17.0,
+  "priceDate": "2026-11-22",
+  "status": "ok",
+  "note": ""
+ },
+ "B0041U92AY": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "only 3P at inflated $43.10; Amazon OOS"
+ },
+ "B0767N448Q": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "last price 2022"
+ },
+ "B0D6X12V7X": {
+  "image": "https://m.media-amazon.com/images/I/61t42Myk5ZL.jpg",
+  "price": 11.96,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B00L9TK484": {
+  "image": "https://m.media-amazon.com/images/I/61AVms+4n0L.jpg",
+  "price": 31.99,
+  "priceDate": "2026-09-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B097F6NJ6C": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "no offers"
+ },
+ "B00J2GBIU4": {
+  "image": "https://m.media-amazon.com/images/I/615qxFaQRVL.jpg",
+  "price": 21.56,
+  "priceDate": "2026-11-19",
+  "status": "ok",
+  "note": ""
+ },
+ "B0001SXFDK": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "last 2023"
+ },
+ "B000PWGDZ4": {
+  "image": "https://m.media-amazon.com/images/I/71dl213kCeL.jpg",
+  "price": 14.99,
+  "priceDate": "2026-11-24",
+  "status": "ok",
+  "note": ""
+ },
+ "B00S49K2H0": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "no history"
+ },
+ "B0013OXII8": {
+  "image": "https://m.media-amazon.com/images/I/7117AqHAziL.jpg",
+  "price": 23.45,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B08WPXPTD8": {
+  "image": "https://m.media-amazon.com/images/I/513BMZ1NS1L.jpg",
+  "price": 74.0,
+  "priceDate": "2026-01-15",
+  "status": "ok",
+  "note": "camel lags"
+ },
+ "B07TK4VYWS": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "last Jun 2026"
+ },
+ "B0064RYTY6": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "since 2020"
+ },
+ "B01D6AQQQC": {
+  "image": "https://m.media-amazon.com/images/I/7187jPDCJwL.jpg",
+  "price": 12.28,
+  "priceDate": "2026-10-19",
+  "status": "ok",
+  "note": ""
+ },
+ "B009KTUGSS": {
+  "image": "https://m.media-amazon.com/images/I/61OhsCU2-dL.jpg",
+  "price": 45.01,
+  "priceDate": "2026-11-16",
+  "status": "ok",
+  "note": ""
+ },
+ "B00Z7OIKXS": {
+  "image": "https://m.media-amazon.com/images/I/71JxcPh6DtL.jpg",
+  "price": 29.97,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B0889HVGNQ": {
+  "image": "https://m.media-amazon.com/images/I/71BQGplVJUL.jpg",
+  "price": 39.99,
+  "priceDate": "2026-10-12",
+  "status": "ok",
+  "note": ""
+ },
+ "B0009DTKJU": {
+  "image": "https://m.media-amazon.com/images/I/612nzJj+lGL.jpg",
+  "price": 24.0,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B09DTN7P4W": {
+  "image": "https://m.media-amazon.com/images/I/61hzvbHkAmL.jpg",
+  "price": 14.96,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B07TD6KJS3": {
+  "image": "https://m.media-amazon.com/images/I/61-WQYAm3ZL.jpg",
+  "price": 11.21,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B00TP54IFO": {
+  "image": "https://m.media-amazon.com/images/I/61aYuhDN7qL.jpg",
+  "price": 20.97,
+  "priceDate": "2026-11-09",
+  "status": "ok",
+  "note": ""
+ },
+ "B0BC27QBGQ": {
+  "image": "https://m.media-amazon.com/images/I/61FnJJXlYyL.jpg",
+  "price": 11.96,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B0013OVVFA": {
+  "image": "https://m.media-amazon.com/images/I/71S4kSk3UcL.jpg",
+  "price": 18.74,
+  "priceDate": "2026-10-02",
+  "status": "ok",
+  "note": ""
+ },
+ "B01B6WXBB0": {
+  "image": "",
+  "price": null,
+  "priceDate": "",
+  "status": "stale",
+  "note": "last Dec 2025"
+ },
+ "B073RP5GGB": {
+  "image": "https://m.media-amazon.com/images/I/61zqeQHxcWL.jpg",
+  "price": 13.46,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B0064QN3NU": {
+  "image": "https://m.media-amazon.com/images/I/719Og9fnGnL.jpg",
+  "price": 27.2,
+  "priceDate": "2026-11-26",
+  "status": "ok",
+  "note": ""
+ },
+ "B0016RNX2S": {
+  "image": "https://m.media-amazon.com/images/I/71UfWQ1GgUL.jpg",
+  "price": 69.0,
+  "priceDate": "2026-02-14",
+  "status": "ok",
+  "note": "camel lags; amazon listing seen at $69"
+ },
+ "B000FGZG4O": {
+  "image": "https://m.media-amazon.com/images/I/61DyspPmgAL.jpg",
+  "price": 63.04,
+  "priceDate": "2026-11-15",
+  "status": "ok",
+  "note": ""
+ },
+ "B0072POIB8": {
+  "image": "https://m.media-amazon.com/images/I/613b86juMWL.jpg",
+  "price": 37.5,
+  "priceDate": "2026-10-05",
+  "status": "ok",
+  "note": ""
+ },
+ "B0CZC9FF8S": {
+  "image": "https://m.media-amazon.com/images/I/71FX1GLYiUL.jpg",
+  "price": 38.99,
+  "priceDate": "2026-11-25",
+  "status": "ok",
+  "note": ""
+ },
+ "B0013OW4WE": {
+  "image": "https://m.media-amazon.com/images/I/71kcfIf9jML.jpg",
+  "price": 19.45,
+  "priceDate": "2026-11-13",
+  "status": "ok",
+  "note": ""
+ },
+ "B000QIY5GG": {
+  "image": "https://m.media-amazon.com/images/I/71q33CeqeOL.jpg",
+  "price": 14.7,
+  "priceDate": "2026-11-19",
+  "status": "ok",
+  "note": ""
+ },
+ "B0013I4WJS": {
+  "image": "https://m.media-amazon.com/images/I/71HbwUpfDSL.jpg",
+  "price": 31.49,
+  "priceDate": "2026-11-27",
+  "status": "ok",
+  "note": ""
+ },
+ "B00PM08H62": {
+  "image": "https://m.media-amazon.com/images/I/41I9lsEqSFL._SL500_.jpg",
+  "price": 19.99,
+  "priceDate": "2026-09-18",
+  "status": "ok",
+  "note": "3P offer Sep 2026"
+ },
+ "B0013OW0NC": {
+  "image": "https://m.media-amazon.com/images/I/81H+DvM-f7L.jpg",
+  "price": 18.75,
+  "priceDate": "2026-11-24",
+  "status": "ok",
+  "note": ""
+ },
+ "B00FL3H9NM": {
+  "image": "https://m.media-amazon.com/images/I/61nk-vqj1AL.jpg",
+  "price": 25.0,
+  "priceDate": "2026-08-15",
+  "status": "ok",
+  "note": "3rd party new"
+ },
+ "B0797DQTVZ": {
+  "image": "https://m.media-amazon.com/images/I/71aVcjDhxaL.jpg",
+  "price": 46.0,
+  "priceDate": "2026-01-14",
+  "status": "ok",
+  "note": "3rd party new"
+ },
+ "B08XP3JG38": {
+  "image": "https://m.media-amazon.com/images/I/514bYtfWlJL.jpg",
+  "price": 19.99,
+  "priceDate": "2026-06-27",
+  "status": "ok",
+  "note": "3rd party new"
+ },
+ "B001716MNK": {
+  "image": "https://m.media-amazon.com/images/I/71rHTzuiE4L.jpg",
+  "price": 55.0,
+  "priceDate": "2026-12-01",
+  "status": "ok",
+  "note": "3rd party new"
+ },
+ "B01LZV18FL": {
+  "image": "https://m.media-amazon.com/images/I/71EaTF0BYKL.jpg",
+  "price": 32.95,
+  "priceDate": "2026-05-01",
+  "status": "ok",
+  "note": "3rd party new"
+ },
+ "B0002ZH83A": {
+  "image": "https://m.media-amazon.com/images/I/616SZvY5VsL.jpg",
+  "price": 29.99,
+  "priceDate": "2026-06-27",
+  "status": "ok",
+  "note": "3rd party new"
+ },
+ "B001F0R6BU": {
+  "image": "https://m.media-amazon.com/images/I/713D8+++lUL.jpg",
+  "price": 10.79,
+  "priceDate": "2026-11-28",
+  "status": "ok",
+  "note": ""
+ },
+ "B00IM56K0O": {
+  "image": "https://m.media-amazon.com/images/I/71QYu6y1osL.jpg",
+  "price": 11.09,
+  "priceDate": "2026-12-22",
+  "status": "ok",
+  "note": "3rd party new"
+ },
+ "B004INBW52": {
+  "image": "https://m.media-amazon.com/images/I/61vhuAEI0xL.jpg",
+  "price": 61.0,
+  "priceDate": "2026-04-10",
+  "status": "ok",
+  "note": "3rd party new"
+ }
+}
