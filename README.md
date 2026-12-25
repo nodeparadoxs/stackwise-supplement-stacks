@@ -55,3 +55,9 @@ PA-API 5.0 was retired 2026-05-15; its successor is the **Creators API** (OAuth 
 
 ## Most Proven Stacks
 - A stack qualifies when at least one Essentials (core) ingredient is graded `strong` for that goal. Shown as a home-page section and a "★ Most proven" filter chip.
+
+## Buy all on Amazon
+- Stack pages: the "💸 Budget: Prime vs Frugal Prime" box ends with two buttons, "🛒 Buy all N on Amazon (paid link)", one for Prime picks and one for Frugal Prime picks. Each tier (Essentials / Complete / Advanced) has its own pre-rendered buttons, so the right ones show for the active tier, including with JavaScript off.
+- Build a Stack: the generated buy list starts with one "🛒 Buy all N on Amazon (paid link)" button that follows the Prime / Frugal Prime toggle and any per-item swaps.
+- Links use Amazon's multi-item cart form: `https://www.amazon.com/gp/aws/cart/add.html?ASIN.1=<asin>&Quantity.1=1&ASIN.2=...` plus `&AssociateTag=stackwise-20`.
+- Only verified ASINs are included. Ask-your-doctor / ask-your-pharmacist items and items without a verified product are skipped, and a note under the buttons names them. Huperzine A combined with Alpha-GPC or citicoline is also left out, matching the Build a Stack safety hold. Repeated ASINs are de-duplicated. If a tier has no verified ASIN, the button is hidden.

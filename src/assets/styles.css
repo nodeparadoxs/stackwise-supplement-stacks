@@ -184,3 +184,13 @@ body.modal-open{overflow:hidden}
 details.b-more summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--accent)}
 @media (max-width:860px){.builder{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:480px){.b-stack li{grid-template-columns:auto minmax(0,1fr)}.b-stack li>.b-side{grid-column:1/-1}}
+
+/* Buy all on Amazon */
+.buyall-box{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.buyall-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.buyall-cell{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
+.buyall-cell .buyall{white-space:normal;text-align:center;max-width:100%}
+.buyall-cell .paid{margin-top:-2px}
+.buyall-how,.buyall-note{margin:8px 0 0}
+#bbuy .buyall-box{margin:12px 0}
+@media(max-width:480px){.buyall-grid{grid-template-columns:1fr}.buyall-cell .buyall{width:100%}}

@@ -160,6 +160,19 @@
   }
 
   // ---------- buy list ----------
+  function cartURL(asins){ return "https://www.amazon.com/gp/aws/cart/add.html?"+asins.map(function(a,i){return "ASIN."+(i+1)+"="+encodeURIComponent(a)+"&Quantity."+(i+1)+"=1";}).join("&")+(TAG?"&AssociateTag="+encodeURIComponent(TAG):""); }
+  function buyAllHTML(){
+    var asins=[], skipped=[], held=[];
+    state.items.forEach(function(x){ var g=ING[x.s], c=choice(x);
+      if(blockedPartners(x.s).length){ held.push(g.name.replace(/ \(.*\)$/,"")); return; }
+      if(g.buy==="amazon"&&c&&c.p&&c.p.asin){ if(asins.indexOf(c.p.asin)<0) asins.push(c.p.asin); } else skipped.push(g.name.replace(/ \(.*\)$/,"")); });
+    if(!asins.length&&!skipped.length&&!held.length) return "";
+    var note="";
+    if(held.length) note+='<p class="small muted buyall-note">Leaves out '+esc(held.join(", "))+' because purchase links for these are withheld while they are combined (see the safety check).</p>';
+    if(skipped.length) note='<p class="small muted buyall-note">'+(asins.length?"Skips "+skipped.length+" item"+(skipped.length>1?"s":"")+" without a verified product link or marked ask-your-doctor or ask-your-pharmacist: "+esc(skipped.join(", "))+".":"No Buy all link: none of the items in your stack has a verified Amazon product link that can be included.")+'</p>';
+    var btn=asins.length?'<div class="buyall-cell"><a class="buy buyall" id="bbuyall" href="'+esc(cartURL(asins))+'" target="_blank" rel="sponsored nofollow noopener">🛒 Buy all '+asins.length+' on Amazon</a>'+(TAG?'<span class="paid">(paid link)</span>':"")+'</div><p class="small muted buyall-how">Adds the verified picks in your buy list ('+(state.mode==="prime"?"Prime":"Frugal Prime")+' preference, including any per-item swaps) to your Amazon cart. Review quantities and prices there before checking out.</p>':"";
+    return '<div class="buyall-box">'+btn+note+'</div>';
+  }
   var buyText="";
   function renderBuy(){
     var box=$("bbuy");
@@ -188,7 +201,7 @@
     });
     var lvl=priced?stackScale(total):null;
     var head='<div class="b-costline"><span><strong>'+state.items.length+'</strong> ingredient'+(state.items.length>1?"s":"")+'</span>'+(lvl?'<span>Relative cost of the list: <strong>'+bars(lvl.length)+'</strong> <span class="small muted">('+priced+' product'+(priced>1?"s":"")+', '+(state.mode==="prime"?"Prime":"Frugal Prime")+' preference'+(blocked?'; excludes '+blocked+' safety-held item'+(blocked>1?'s':''):'')+')</span></span>':(blocked?'<span class="ask">Cost estimate excludes '+blocked+' safety-held item'+(blocked>1?'s':'')+'.</span>':""))+'</div>';
-    box.innerHTML=head+'<ol class="buy-list" style="list-style:none">'+html+'</ol>'+(TAG?'<p class="small muted">As an Amazon Associate I earn from qualifying purchases. StackWise may earn a commission at no extra cost to you.</p>':"")+'<p class="price-note" data-static="1">Cost is shown as relative levels ($ to $$$$), not prices. Check the current price and label on Amazon before you buy.</p>';
+    box.innerHTML=head+buyAllHTML()+'<ol class="buy-list" style="list-style:none">'+html+'</ol>'+(TAG?'<p class="small muted">As an Amazon Associate I earn from qualifying purchases. StackWise may earn a commission at no extra cost to you.</p>':"")+'<p class="price-note" data-static="1">Cost is shown as relative levels ($ to $$$$), not prices. Check the current price and label on Amazon before you buy.</p>';
     buyText="My StackWise stack ("+(state.mode==="prime"?"Prime":"Frugal Prime")+" picks)\n"+lines.join("\n")+"\n\n"+shareURL()+(TAG?"\n\nAs an Amazon Associate I earn from qualifying purchases.":"");
     if(window.__swHydrate) window.__swHydrate(box);
   }

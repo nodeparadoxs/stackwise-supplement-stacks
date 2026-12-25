@@ -76,6 +76,46 @@ function pickCard(slug, kind, p) {
     <span class="pick-price"><span class="rel">${bars(pscale(p))} <span class="muted">relative cost${p.asNeeded ? " per pack" : " per month"}</span></span><span class="live-price" hidden></span></span>
     <a class="buy sm" href="${esc(dpUrl(p.asin))}" target="_blank" rel="sponsored nofollow noopener">View on Amazon<span class="vh"> (${esc(k.label)}: ${esc(p.brand)}, opens in new tab)</span></a>${HAS_TAG ? `<span class="paid">(paid link)</span>` : ""}</div></div>`;
 }
+// "Buy all on Amazon": Amazon's multi-item cart form. Only verified ASINs of buyable ingredients; ask-first and search-only items are skipped.
+const cartUrl = asins => `${C.AMAZON_DOMAIN}/gp/aws/cart/add.html?${asins.map((a, i) => `ASIN.${i + 1}=${encodeURIComponent(a)}&Quantity.${i + 1}=1`).join("&")}${HAS_TAG ? `&AssociateTag=${encodeURIComponent(TAG)}` : ""}`;
+function buyAllSet(vis, kind) {
+  const asins = [], skipped = [], held = [];
+  const ids = vis.map(x => x.ing);
+  // Same rule as Build a Stack: purchase links for Huperzine A combined with Alpha-GPC or citicoline are withheld.
+  const heldCombo = ids.includes("huperzine-a") && (ids.includes("alpha-gpc") || ids.includes("citicoline"));
+  for (const x of vis) {
+    if (heldCombo && (x.ing === "huperzine-a" || x.ing === "alpha-gpc" || x.ing === "citicoline")) { held.push(x.ing); continue; }
+    const P = picksOf(x.ing);
+    const p = P && (kind === "prime" ? (P.prime || P.frugal) : (P.frugal || P.prime));
+    if (p && p.asin) { if (!asins.includes(p.asin)) asins.push(p.asin); } else skipped.push(x.ing);
+  }
+  return { asins, skipped, held };
+}
+function buyAllBlock(s, k, inc) {
+  const vis = s.items.filter(x => inc.includes(x.tier));
+  const sets = { prime: buyAllSet(vis, "prime"), frugal: buyAllSet(vis, "frugal") };
+  const paid = HAS_TAG ? ` <span class="paid">(paid link)</span>` : "";
+  const btns = ["prime", "frugal"].filter(kind => sets[kind].asins.length).map(kind => {
+    const n = sets[kind].asins.length, label = kind === "prime" ? "Prime" : "Frugal Prime";
+    return `<a class="buy buyall buyall-${kind}" data-kind="${kind}" href="${esc(cartUrl(sets[kind].asins))}" target="_blank" rel="sponsored nofollow noopener">🛒 Buy all ${n} on Amazon<span class="vh"> (${label} picks, ${esc(TIER_LABEL[k])} tier, adds them to your Amazon cart, opens in new tab)</span></a>${paid}`;
+  });
+  const skipped = [...new Set([...sets.prime.skipped, ...sets.frugal.skipped])];
+  const held = [...new Set([...sets.prime.held, ...sets.frugal.held])];
+  const heldNote = held.length ? `<p class="small muted buyall-note">Leaves out ${esc(held.map(i => ING[i].name.replace(/ \(.*\)$/, "")).join(" and "))}: purchase links for these are withheld while they are combined, because together they can cause additive cholinergic effects.</p>` : "";
+  const names = skipped.map(i => ING[i].name.replace(/ \(.*\)$/, ""));
+  let note = "";
+  if (skipped.length) {
+    const ask = skipped.some(i => ING[i].buy !== "amazon"), nover = skipped.some(i => ING[i].buy === "amazon");
+    const why = [nover ? "without a verified product link" : "", ask ? "marked ask-your-doctor or ask-your-pharmacist" : ""].filter(Boolean).join(" or ");
+    note = btns.length
+      ? `<p class="small muted buyall-note">Skips ${skipped.length} item${skipped.length > 1 ? "s" : ""} ${why}: ${esc(names.join(", "))}.</p>`
+      : `<p class="small muted buyall-note">No Buy all link for this tier: none of its items has a verified Amazon product link.</p>`;
+  }
+  if (!btns.length && !note && !heldNote) return "";
+  if (!btns.length && !note && heldNote) note = `<p class="small muted buyall-note">No Buy all link for this tier: none of its items has a verified Amazon product link that can be included.</p>`;
+  return `<div class="buyall-box">${btns.length ? `<div class="buyall-grid">${["prime", "frugal"].map(kind => { const b = btns.find(x => x.includes(`data-kind="${kind}"`)); return `<div class="buyall-cell">${b ? `<span class="pick-label"${kind === "frugal" ? ' style="background:#9a6412"' : ""}>${kind === "prime" ? "Prime" : "Frugal Prime"}</span>${b}` : ""}</div>`; }).join("")}</div>` : ""}${btns.length ? `<p class="small muted buyall-how">Adds the verified ${esc(TIER_LABEL[k])}-tier picks to your Amazon cart. Review quantities and prices there before checking out.</p>` : ""}${note}${heldNote}</div>`;
+}
+
 const DISCLAIMER = "Product prices and availability are accurate as of the date/time indicated and are subject to change. Any price and availability information displayed on Amazon at the time of purchase will apply to the purchase of this product.";
 const priceNote = `<p class="price-note" data-static="1">Cost is shown as relative levels ($ to $$$$), not prices. Check the current price and label on Amazon before you buy.</p>`;
 function buyCta(slug, { note = true } = {}) {
@@ -202,7 +242,7 @@ function costBox(s) {
   const rows = Object.entries(TIER_INC).map(([k, inc]) => {
     const vis = s.items.filter(x => inc.includes(x.tier));
     const c = stackCost(vis);
-    if (!c.priced) return `<div class="tl tl-${k}"><p class="small muted">No products to compare in this tier yet.</p></div>`;
+    if (!c.priced) return `<div class="tl tl-${k}"><p class="small muted">No products to compare in this tier yet.</p>${buyAllBlock(s, k, inc)}</div>`;
     const pairs = vis.map(x => picksOf(x.ing)).filter(Boolean).map(P => { const a = (P.prime || P.frugal).asin, b = (P.frugal || P.prime).asin; return [a, b]; });
     const pn = scale(c.prime).length, fn = scale(c.frugal).length;
     const verdict = fn < pn ? "Frugal Prime is the lower-cost route for this tier." : "Both options land in the same budget band for this tier.";
@@ -210,7 +250,7 @@ function costBox(s) {
     return `<div class="tl tl-${k}" data-pairs="${esc(JSON.stringify(pairs))}"><div class="costs"><div class="cost cost-prime"><span class="pick-label">Prime</span>${bars(pn)}<span class="small muted">Premium brands</span></div>
       <div class="cost cost-frugal"><span class="pick-label">Frugal Prime</span>${bars(fn)}<span class="small muted">Budget-friendly picks</span></div></div>
       <p class="small"><strong>${verdict}</strong></p><div class="live-cost small" hidden></div>
-      <p class="small muted">${TIER_LABEL[k]} tier, ${c.priced} product(s) at typical doses.${notes ? " " + esc(notes.charAt(0).toUpperCase() + notes.slice(1)) + "." : ""}</p></div>`;
+      <p class="small muted">${TIER_LABEL[k]} tier, ${c.priced} product(s) at typical doses.${notes ? " " + esc(notes.charAt(0).toUpperCase() + notes.slice(1)) + "." : ""}</p>${buyAllBlock(s, k, inc)}</div>`;
   }).join("");
   return `<section class="box budget" aria-labelledby="cost-${s.id}"><h2 id="cost-${s.id}">💸 Budget: Prime vs Frugal Prime</h2>
     <p class="small">Both options work. <strong>Prime</strong> picks a premium brand that's third-party tested where possible; <strong>Frugal Prime</strong> picks a cheaper product with the right form and dose from a reputable brand. More $ = higher monthly cost.</p>${rows}${priceNote}</section>`;
