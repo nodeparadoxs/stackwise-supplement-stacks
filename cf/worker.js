@@ -35,14 +35,25 @@ async function getItems(token, tag, ids, attempt = 0) {
   return r.json();
 }
 
+function safeImage(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && !url.username && !url.password &&
+      ["m.media-amazon.com", "images-na.ssl-images-amazon.com"].includes(url.hostname) ? url.href : null;
+  } catch { return null; }
+}
+
 function compact(item) {
   const L = (item.offersV2 && item.offersV2.listings) || [];
   const l = L.find(x => x.isBuyBoxWinner) || L[0];
   const img = item.images && item.images.primary && (item.images.primary.medium || item.images.primary.small || item.images.primary.large);
-  const out = { image: img ? img.url : null, title: item.itemInfo && item.itemInfo.title ? item.itemInfo.title.displayValue : null };
-  if (l && l.price && l.price.money && l.price.money.amount > 0) {
-    out.price = l.price.money.amount; out.display = l.price.money.displayAmount; out.currency = l.price.money.currency;
-    out.availability = (l.availability && l.availability.type) || "IN_STOCK"; out.seller = l.merchantInfo && l.merchantInfo.name || null;
+  const out = { image: safeImage(img?.url), title: item.itemInfo?.title?.displayValue ?? null };
+  const money = l?.price?.money;
+  // The US storefront supports USD only; do not forward upstream display
+  // markup or coerce arbitrary values into a price used in HTML.
+  if (money && typeof money.amount === "number" && Number.isFinite(money.amount) && money.amount > 0 && money.currency === "USD") {
+    out.price = money.amount; out.display = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(money.amount); out.currency = "USD";
+    out.availability = l.availability?.type || "IN_STOCK"; out.seller = l.merchantInfo?.name || null;
   } else out.availability = "UNAVAILABLE";
   return out;
 }
@@ -62,7 +73,12 @@ async function refresh(id, secret, tag, version) {
   return { items, errors };
 }
 
-const json = (obj, status, cache) => new Response(JSON.stringify(obj), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": cache } });
+const json = (obj, status, cache, extra = {}) => new Response(JSON.stringify(obj), {
+  status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": cache,
+    "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY",
+    "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
+    "Referrer-Policy": "strict-origin", ...extra }
+});
 
 async function prices(request, env, ctx, force) {
   const id = env.CREATORS_CLIENT_ID, secret = env.CREATORS_CLIENT_SECRET, tag = (env.AFFILIATE_TAG || "stackwise-20").trim();
@@ -76,7 +92,7 @@ async function prices(request, env, ctx, force) {
     ctx.waitUntil(cache.put(key, res.clone()));
     return res;
   } catch (e) {
-    return json({ live: false, reason: String(e.message || e).slice(0, 80) }, 502, "no-store");
+    return json({ live: false, reason: "upstream unavailable" }, 502, "no-store");
   }
 }
 
@@ -84,8 +100,9 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname === "/api/prices" || url.pathname === "/api/prices/") {
-      if (request.method !== "GET" && request.method !== "HEAD") return json({ error: "method not allowed" }, 405, "no-store");
-      return prices(request, env, ctx, false);
+      if (request.method !== "GET" && request.method !== "HEAD") return json({ error: "method not allowed" }, 405, "no-store", { Allow: "GET, HEAD" });
+      const response = await prices(request, env, ctx, false);
+      return request.method === "HEAD" ? new Response(null, { status: response.status, headers: response.headers }) : response;
     }
     if (url.pathname.startsWith("/api/")) return json({ error: "not found" }, 404, "no-store");
     return env.ASSETS.fetch(request);
@@ -94,3 +111,5 @@ export default {
     ctx.waitUntil(prices(new Request("https://stackwise.internal/api/prices/"), env, ctx, true).then(r => r.text()));
   }
 };
+
+export { compact }; // pure helper exercised by the local test suite
