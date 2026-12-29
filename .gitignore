@@ -3,3 +3,7 @@ node_modules/
 .env
 .env.*
 .DS_Store
+
+.dev.vars
+.dev.vars.*
+!.env.example

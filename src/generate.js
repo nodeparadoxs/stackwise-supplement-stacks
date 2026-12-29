@@ -54,7 +54,7 @@ const CSS_URL = `/assets/styles.${hash(css)}.css`, JS_URL = `/assets/app.${hash(
 write(CSS_URL, css); write(JS_URL, js);
 const FAVICON = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#1f7a5a"/><rect x="7" y="19" width="18" height="5" rx="2.5" fill="#fff"/><rect x="9" y="12.5" width="14" height="5" rx="2.5" fill="#bfe6d4"/><rect x="11" y="6" width="10" height="5" rx="2.5" fill="#fff"/></svg>`;
 write("/favicon.svg", FAVICON);
-write("/_headers", "/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n"); // Cloudflare static-asset headers (ignored elsewhere)
+write("/_headers", "/*\n  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://m.media-amazon.com https://images-na.ssl-images-amazon.com; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: DENY\n  Referrer-Policy: strict-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n"); // Cloudflare static-asset headers (ignored elsewhere)
 
 // ---------- helpers ----------
 const amazonUrl = q => `${C.AMAZON_DOMAIN}/s?k=${encodeURIComponent(q).replace(/%20/g, "+")}${HAS_TAG ? `&tag=${encodeURIComponent(TAG)}` : ""}`;

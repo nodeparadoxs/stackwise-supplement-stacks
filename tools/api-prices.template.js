@@ -39,14 +39,25 @@ async function getItems(token, tag, ids, attempt = 0) {
 }
 
 // Pick the buy-box listing (else the first New listing). Returns a compact record.
+function safeImage(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && !url.username && !url.password &&
+      ["m.media-amazon.com", "images-na.ssl-images-amazon.com"].includes(url.hostname) ? url.href : null;
+  } catch { return null; }
+}
+
 function compact(item) {
   const L = (item.offersV2 && item.offersV2.listings) || [];
   const l = L.find(x => x.isBuyBoxWinner) || L[0];
   const img = item.images && item.images.primary && (item.images.primary.medium || item.images.primary.small || item.images.primary.large);
-  const out = { image: img ? img.url : null, title: item.itemInfo && item.itemInfo.title ? item.itemInfo.title.displayValue : null };
-  if (l && l.price && l.price.money && l.price.money.amount > 0) {
-    out.price = l.price.money.amount; out.display = l.price.money.displayAmount; out.currency = l.price.money.currency;
-    out.availability = (l.availability && l.availability.type) || "IN_STOCK"; out.seller = l.merchantInfo && l.merchantInfo.name || null;
+  const out = { image: safeImage(img?.url), title: item.itemInfo?.title?.displayValue ?? null };
+  const money = l?.price?.money;
+  // The US storefront supports USD only; do not forward upstream display
+  // markup or coerce arbitrary values into a price used in HTML.
+  if (money && typeof money.amount === "number" && Number.isFinite(money.amount) && money.amount > 0 && money.currency === "USD") {
+    out.price = money.amount; out.display = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(money.amount); out.currency = "USD";
+    out.availability = l.availability?.type || "IN_STOCK"; out.seller = l.merchantInfo?.name || null;
   } else out.availability = "UNAVAILABLE";
   return out;
 }
@@ -67,6 +78,13 @@ async function refresh(id, secret, tag, version) {
 }
 
 module.exports = async (req, res) => {
+  res.setHeader("X-Content-Type-Options", "nosniff");
+  res.setHeader("Referrer-Policy", "strict-origin");
+  if (!["GET", "HEAD"].includes(req.method)) {
+    res.setHeader("Allow", "GET, HEAD");
+    res.setHeader("Cache-Control", "no-store");
+    return res.status(405).json({ error: "method not allowed" });
+  }
   const id = process.env.CREATORS_CLIENT_ID, secret = process.env.CREATORS_CLIENT_SECRET, tag = (process.env.AFFILIATE_TAG || "").trim();
   if (!id || !secret || !tag) { res.setHeader("Cache-Control", "no-store"); return res.status(503).json({ live: false, reason: "not configured" }); }
   try {
@@ -75,7 +93,7 @@ module.exports = async (req, res) => {
     return res.status(200).json({ live: true, generatedAt: new Date().toISOString(), count: Object.keys(items).length, errors: errors.length, items });
   } catch (e) {
     res.setHeader("Cache-Control", "no-store");
-    return res.status(502).json({ live: false, reason: String(e.message || e).slice(0, 80) });
+    return res.status(502).json({ live: false, reason: "upstream unavailable" });
   }
 };
 module.exports._test = { compact };
